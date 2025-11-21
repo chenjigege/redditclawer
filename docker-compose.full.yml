@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  reddit-crawler:
+    build: .
+    container_name: reddit-crawler-app
+    environment:
+      - TZ=Asia/Shanghai
+      - PYTHONUNBUFFERED=1
+      - FLASK_ENV=production
+    volumes:
+      - ./config:/app/config:ro
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./exports:/app/exports
+    expose:
+      - "5002"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5002/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - reddit-network
+
+  nginx:
+    image: nginx:alpine
+    container_name: reddit-crawler-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - reddit-crawler
+    restart: unless-stopped
+    networks:
+      - reddit-network
+
+networks:
+  reddit-network:
+    driver: bridge
+
+
+
+
+

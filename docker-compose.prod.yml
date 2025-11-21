@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  reddit-crawler:
+    build: .
+    container_name: reddit-crawler-prod
+    environment:
+      - TZ=Asia/Shanghai
+      - PYTHONUNBUFFERED=1
+      - FLASK_ENV=production
+      - GUNICORN_WORKERS=4
+      - GUNICORN_TIMEOUT=120
+    volumes:
+      - ./config:/app/config:ro
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./exports:/app/exports
+    ports:
+      - "5002:5002"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5002/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+          cpus: '1.0'
+        reservations:
+          memory: 512M
+          cpus: '0.5'
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "5"
+    networks:
+      - reddit-network
+
+networks:
+  reddit-network:
+    driver: bridge
+
+
+
+
+

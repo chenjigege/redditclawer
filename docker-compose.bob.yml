@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  reddit-crawler-bob:
+    build:
+      context: .
+      dockerfile: Dockerfile.fast
+    container_name: reddit-crawler-bob
+    environment:
+      - TZ=Asia/Shanghai
+      - PYTHONUNBUFFERED=1
+      - FLASK_ENV=production
+      - USER_ID=bob
+    volumes:
+      - ./config/users/bob:/app/config:ro
+      - ./data/users/bob:/app/data
+      - ./logs/users/bob:/app/logs
+      - ./exports/users/bob:/app/exports
+      - ./frontend:/app/frontend:ro
+    ports:
+      - "5003:5002"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5002/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+        reservations:
+          memory: 256M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - reddit-network-bob
+
+networks:
+  reddit-network-bob:
+    driver: bridge

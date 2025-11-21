@@ -1,0 +1,2208 @@
+/* Reddit爬虫工具 - Reddit橙色主题样式 */
+
+/* ==================== Reddit橙色主题颜色系统 ==================== */
+:root {
+    /* Reddit品牌颜色 */
+    --reddit-orange: #FF4500;
+    --reddit-orange-hover: #E03E00;
+    --reddit-orange-active: #CC3700;
+    --reddit-orange-light: #FF6B35;
+    --reddit-orange-dark: #B33000;
+    
+    /* Reddit蓝色 (用于链接和信息) */
+    --reddit-blue: #0079D3;
+    --reddit-blue-hover: #005BA1;
+    --reddit-blue-light: #24A0ED;
+    
+    /* Reddit投票颜色 */
+    --reddit-upvote: #FF8B60;
+    --reddit-downvote: #9494FF;
+    
+    /* 背景色系 - 浅色主题 */
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #FAFAFA;
+    --bg-tertiary: #F6F7F8;
+    --bg-hover: #F0F0F0;
+    --bg-active: #E8E8E8;
+    --bg-accent: #FFF8F5;  /* 橙色调背景 */
+    
+    /* 文字颜色 - Reddit风格 */
+    --text-primary: #1A1A1B;
+    --text-secondary: #7C7C83;
+    --text-tertiary: #A5A5A5;
+    --text-disabled: #D7DADC;
+    --text-on-brand: #FFFFFF;
+    --text-link: var(--reddit-blue);
+    
+    /* 边框和分割线 */
+    --border-color: #EDEFF1;
+    --border-subtle: #F6F7F8;
+    --divider-color: #EDEFF1;
+    
+    /* 圆角系统 */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 50%;
+    
+    /* 阴影系统 - Reddit风格微妙阴影 */
+    --shadow-1: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.1);
+    --shadow-3: 0 4px 12px rgba(0, 0, 0, 0.12);
+    --shadow-4: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --shadow-reddit: 0 2px 4px rgba(255, 69, 0, 0.1);
+    
+    /* 间距系统 */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+    --space-16: 64px;
+    
+    /* 字体系统 */
+    --font-primary: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: "SF Mono", Monaco, "Cascadia Code", Consolas, monospace;
+    
+    --font-size-xs: 11px;
+    --font-size-sm: 12px;
+    --font-size-base: 14px;
+    --font-size-md: 16px;
+    --font-size-lg: 18px;
+    --font-size-xl: 20px;
+    --font-size-2xl: 24px;
+    --font-size-3xl: 32px;
+    
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.4;
+    --line-height-relaxed: 1.6;
+    
+    /* 过渡动画 */
+    --transition-fast: 0.1s ease;
+    --transition-normal: 0.2s ease;
+    --transition-slow: 0.3s ease;
+    --transition-all: all 0.2s ease;
+    
+    /* 状态颜色 - Reddit风格 */
+    --success-color: #46D160;
+    --success-bg: #F0FDF4;
+    --warning-color: #FF8500;
+    --warning-bg: #FFFBF0;
+    --error-color: #FF3333;
+    --error-bg: #FEF2F2;
+    --info-color: var(--reddit-blue);
+    --info-bg: #F0F9FF;
+}
+
+/* 暗色主题 - Reddit Dark模式 */
+[data-theme="dark"] {
+    /* 背景色 */
+    --bg-primary: #030303;
+    --bg-secondary: #1A1A1B;
+    --bg-tertiary: #272729;
+    --bg-hover: #343536;
+    --bg-active: #474748;
+    --bg-accent: #1F1611;  /* 暗色橙色调背景 */
+    
+    /* 文字颜色 */
+    --text-primary: #D7DADC;
+    --text-secondary: #818384;
+    --text-tertiary: #6A6B6C;
+    --text-disabled: #474748;
+    
+    /* 边框和分割线 */
+    --border-color: #343536;
+    --border-subtle: #272729;
+    --divider-color: #343536;
+    
+    /* 阴影在暗色主题中更明显 */
+    --shadow-1: 0 1px 3px rgba(0, 0, 0, 0.3);
+    --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.4);
+    --shadow-3: 0 4px 12px rgba(0, 0, 0, 0.5);
+    --shadow-4: 0 8px 24px rgba(0, 0, 0, 0.6);
+    --shadow-reddit: 0 2px 4px rgba(255, 69, 0, 0.3);
+}
+
+/* ==================== 基础样式重置 ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-normal);
+    line-height: var(--line-height-normal);
+    color: var(--text-primary);
+    background-color: var(--bg-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==================== 布局容器 ==================== */
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-primary);
+}
+
+/* 顶部导航栏 - Reddit风格 */
+.app-header {
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 var(--space-6);
+    height: 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-1);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.app-title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin: 0;
+    line-height: var(--line-height-tight);
+}
+
+.app-icon {
+    font-size: 24px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.app-subtitle {
+    font-size: var(--font-size-sm);
+    color: var(--text-tertiary);
+    font-weight: var(--font-weight-normal);
+    margin-left: var(--space-2);
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .app-subtitle {
+        display: inline;
+    }
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+/* 状态概览栏 - Reddit风格 */
+.status-bar {
+    background: var(--bg-secondary);
+    padding: var(--space-3) var(--space-6);
+    display: flex;
+    gap: var(--space-8);
+    flex-wrap: wrap;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    min-height: 52px;
+    justify-content: center;
+}
+
+.status-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-width: auto;
+}
+
+.status-label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    font-weight: var(--font-weight-normal);
+}
+
+.status-value {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-primary);
+}
+
+.api-status {
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-xs) !important;
+    font-weight: var(--font-weight-medium) !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.api-status.connected {
+    background: var(--success-bg);
+    color: var(--success-color);
+}
+
+.api-status.error {
+    background: var(--error-bg);
+    color: var(--error-color);
+}
+
+.api-status.testing {
+    background: var(--warning-bg);
+    color: var(--warning-color);
+}
+
+/* 控制区域 - Reddit风格搜索 */
+.control-section {
+    padding: var(--space-6);
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.search-container {
+    margin-bottom: var(--space-6);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.input-group {
+    display: flex;
+    gap: 0;
+    margin-bottom: var(--space-4);
+    height: 44px;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--bg-primary);
+    transition: var(--transition-all);
+}
+
+.input-group:focus-within {
+    border-color: var(--reddit-orange);
+    box-shadow: 0 0 0 1px var(--reddit-orange);
+}
+
+.search-input {
+    flex: 1;
+    padding: 0 var(--space-4);
+    border: none;
+    background: transparent;
+    font-size: var(--font-size-base);
+    color: var(--text-primary);
+    outline: none;
+    font-family: var(--font-primary);
+}
+
+.search-input::placeholder {
+    color: var(--text-tertiary);
+    font-weight: var(--font-weight-normal);
+}
+
+.search-btn {
+    padding: 0 var(--space-6);
+    background: var(--reddit-orange);
+    color: var(--text-on-brand);
+    border: none;
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    min-width: 120px;
+    transition: var(--transition-all);
+}
+
+.search-btn:hover {
+    background: var(--reddit-orange-hover);
+}
+
+.search-options {
+    display: flex;
+    gap: var(--space-6);
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: var(--space-4);
+}
+
+.option-group {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.option-group label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    white-space: nowrap;
+    font-weight: var(--font-weight-normal);
+}
+
+.select-input {
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+    font-family: var(--font-primary);
+    min-width: 80px;
+    height: 36px;
+}
+
+.select-input:focus {
+    outline: none;
+    border-color: var(--reddit-orange);
+    box-shadow: 0 0 0 1px var(--reddit-orange);
+}
+
+/* 时间区间爬取区域 */
+.time-range-section {
+    background: var(--bg-accent);
+    padding: var(--space-6);
+    border-bottom: 1px solid var(--border-color);
+    margin: 0;
+}
+
+.time-range-section h3 {
+    color: var(--text-primary);
+    margin-bottom: var(--space-4);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+}
+
+.time-range-controls {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    align-items: end;
+}
+
+.date-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.date-group label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    font-weight: var(--font-weight-medium);
+}
+
+.date-group input[type="datetime-local"] {
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+    font-family: var(--font-primary);
+}
+
+.crawl-options {
+    display: flex;
+    gap: var(--space-4);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.crawl-options label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+.crawl-options input[type="number"] {
+    width: 80px;
+    padding: var(--space-1) var(--space-2);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    margin-left: var(--space-2);
+}
+
+/* ==================== 工具栏 - Reddit风格 ==================== */
+.toolbar {
+    background: var(--bg-primary);
+    padding: var(--space-4) var(--space-6);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    min-height: 64px;
+}
+
+.toolbar-left,
+.toolbar-center,
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.toolbar-center {
+    gap: var(--space-6);
+    flex: 1;
+    justify-content: center;
+}
+
+/* 视图切换 */
+.view-toggle {
+    display: flex;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    padding: var(--space-1);
+}
+
+.view-toggle .btn {
+    border: none;
+    border-radius: var(--radius-md);
+    margin: 0;
+    padding: var(--space-2) var(--space-4);
+    background: transparent;
+    min-height: 32px;
+    min-width: 40px;
+}
+
+.view-toggle .btn.active {
+    background: var(--reddit-orange);
+    color: var(--text-on-brand);
+    font-weight: var(--font-weight-medium);
+    box-shadow: var(--shadow-1);
+}
+
+.view-toggle .btn:hover:not(.active) {
+    background: var(--bg-hover);
+}
+
+/* 批量操作 */
+.batch-actions {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.advanced-controls {
+    display: flex;
+    gap: var(--space-2);
+}
+
+/* 下拉菜单 */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-3);
+    z-index: 1000;
+    min-width: 200px;
+    display: none;
+}
+
+.dropdown.active .dropdown-menu {
+    display: block;
+}
+
+.dropdown-item {
+    display: block;
+    padding: var(--space-2) var(--space-4);
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: var(--transition-all);
+    font-size: var(--font-size-sm);
+}
+
+.dropdown-item:hover {
+    background: var(--bg-hover);
+}
+
+/* ==================== 按钮组件 - Reddit风格 ==================== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    font-family: var(--font-primary);
+    line-height: var(--line-height-tight);
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+    cursor: pointer;
+    user-select: none;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    transition: var(--transition-all);
+    position: relative;
+    white-space: nowrap;
+    min-height: 36px;
+    letter-spacing: 0.2px;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* 主要按钮 - Reddit橙 */
+.btn-primary {
+    color: var(--text-on-brand);
+    background-color: var(--reddit-orange);
+    border-color: var(--reddit-orange);
+    font-weight: var(--font-weight-semibold);
+}
+
+.btn-primary:hover:not(:disabled) {
+    background-color: var(--reddit-orange-hover);
+    border-color: var(--reddit-orange-hover);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-reddit);
+}
+
+.btn-primary:active:not(:disabled) {
+    background-color: var(--reddit-orange-active);
+    transform: translateY(0);
+}
+
+/* 成功按钮 */
+.btn-success {
+    color: var(--text-on-brand);
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+}
+
+.btn-success:hover:not(:disabled) {
+    background-color: #22C55E;
+    transform: translateY(-1px);
+}
+
+/* 信息按钮 */
+.btn-info {
+    color: var(--text-on-brand);
+    background-color: var(--reddit-blue);
+    border-color: var(--reddit-blue);
+}
+
+.btn-info:hover:not(:disabled) {
+    background-color: var(--reddit-blue-hover);
+    transform: translateY(-1px);
+}
+
+/* 警告按钮 */
+.btn-warning {
+    color: var(--text-on-brand);
+    background-color: var(--warning-color);
+    border-color: var(--warning-color);
+}
+
+.btn-warning:hover:not(:disabled) {
+    background-color: #EA580C;
+    transform: translateY(-1px);
+}
+
+/* 次要按钮 */
+.btn-secondary {
+    color: var(--text-primary);
+    background-color: var(--bg-hover);
+    border-color: var(--border-color);
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background-color: var(--bg-active);
+    border-color: var(--border-color);
+    transform: translateY(-1px);
+}
+
+/* 图标按钮 */
+.btn-icon {
+    padding: var(--space-2);
+    min-width: 36px;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-full);
+}
+
+.btn-icon:hover:not(:disabled) {
+    background-color: var(--bg-hover);
+}
+
+/* 大按钮 */
+.btn-lg {
+    padding: var(--space-3) var(--space-6);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    min-height: 44px;
+}
+
+/* 切换按钮 */
+.btn-toggle {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    border-radius: var(--radius-sm);
+}
+
+.btn-toggle:hover:not(:disabled) {
+    background-color: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+.btn-toggle.active {
+    background: var(--reddit-orange);
+    color: var(--text-on-brand);
+    border-color: var(--reddit-orange);
+}
+
+/* 按钮徽章 */
+.btn-badge {
+    background: rgba(255, 255, 255, 0.2);
+    color: inherit;
+    font-size: var(--font-size-xs);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-lg);
+    margin-left: var(--space-2);
+    min-width: 18px;
+    font-weight: var(--font-weight-semibold);
+    line-height: 1;
+}
+
+/* 一键推送按钮 - 特殊样式 */
+#pushAllToFeishuBtn {
+    background: linear-gradient(135deg, var(--reddit-orange) 0%, var(--reddit-orange-dark) 100%);
+    color: var(--text-on-brand);
+    font-weight: var(--font-weight-bold);
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-reddit);
+}
+
+#pushAllToFeishuBtn:hover:not(:disabled) {
+    background: linear-gradient(135deg, var(--reddit-orange-hover) 0%, var(--reddit-orange-active) 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 69, 0, 0.3);
+}
+
+#pushAllToFeishuBtn:active:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+/* ==================== 筛选栏 ==================== */
+.filter-bar {
+    background: var(--bg-secondary);
+    padding: var(--space-3) var(--space-6);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    gap: var(--space-6);
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.filter-group label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    white-space: nowrap;
+    font-weight: var(--font-weight-normal);
+}
+
+.filter-input {
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+    font-family: var(--font-primary);
+    min-width: 200px;
+    transition: var(--transition-all);
+}
+
+.filter-input:focus {
+    outline: none;
+    border-color: var(--reddit-orange);
+    box-shadow: 0 0 0 1px var(--reddit-orange);
+}
+
+/* ==================== 主要内容区域 ==================== */
+.main-content {
+    flex: 1;
+    padding: var(--space-6);
+    background: var(--bg-primary);
+    overflow-y: auto;
+}
+
+/* 空状态 */
+.empty-state {
+    text-align: center;
+    padding: var(--space-16) var(--space-6);
+    color: var(--text-secondary);
+}
+
+.empty-icon {
+    font-size: 80px;
+    margin-bottom: var(--space-8);
+    opacity: 0.6;
+    display: block;
+}
+
+.empty-state h3 {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--space-4);
+    color: var(--text-primary);
+    line-height: var(--line-height-tight);
+}
+
+.empty-state p {
+    font-size: var(--font-size-base);
+    margin-bottom: var(--space-8);
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: var(--line-height-relaxed);
+    color: var(--text-secondary);
+}
+
+.empty-actions {
+    display: flex;
+    gap: var(--space-3);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* 帖子网格 */
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--space-6);
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 列表视图 */
+.posts-grid.list-view {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+}
+
+.posts-grid.list-view .post-card {
+    display: flex;
+    max-height: 120px;
+}
+
+.posts-grid.list-view .post-thumbnail {
+    width: 160px;
+    height: 100px;
+    flex-shrink: 0;
+}
+
+.posts-grid.list-view .post-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+/* ==================== 帖子卡片 - Reddit风格 ==================== */
+.post-card {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: var(--transition-normal);
+    position: relative;
+    cursor: pointer;
+    box-shadow: var(--shadow-1);
+}
+
+.post-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-3);
+    border-color: var(--reddit-orange);
+}
+
+.post-card.selected {
+    border-color: var(--reddit-orange);
+    box-shadow: 0 0 0 2px rgba(255, 69, 0, 0.2);
+}
+
+/* 帖子选择框 */
+.post-checkbox {
+    position: absolute;
+    top: var(--space-3);
+    left: var(--space-3);
+    z-index: 3;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: var(--reddit-orange);
+    border-radius: var(--radius-sm);
+}
+
+.post-checkbox:checked {
+    background: var(--reddit-orange);
+    border-color: var(--reddit-orange);
+}
+
+/* 帖子信息区域 */
+.post-info {
+    padding: var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.post-title {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-primary);
+    line-height: var(--line-height-normal);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    word-break: break-word;
+    margin: 0;
+}
+
+.post-card:hover .post-title {
+    color: var(--reddit-orange);
+    transition: color var(--transition-fast);
+}
+
+.post-meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    font-size: var(--font-size-sm);
+    color: var(--text-tertiary);
+    flex-wrap: wrap;
+}
+
+.post-stats {
+    color: var(--text-tertiary);
+    font-size: var(--font-size-sm);
+}
+
+.post-meta-separator {
+    width: 3px;
+    height: 3px;
+    background: var(--text-tertiary);
+    border-radius: var(--radius-full);
+    flex-shrink: 0;
+}
+
+.post-author {
+    color: var(--text-secondary);
+    font-weight: var(--font-weight-normal);
+    font-size: var(--font-size-sm);
+}
+
+.post-subreddit {
+    color: var(--reddit-orange);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--font-size-sm);
+}
+
+/* 帖子底部行：推送状态 + 操作按钮 */
+.post-bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--space-2);
+}
+
+.post-push-status {
+    display: inline-block;
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-lg);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-medium);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.post-push-status.pending {
+    background: var(--warning-bg);
+    color: var(--warning-color);
+}
+
+.post-push-status.pushed {
+    background: var(--success-bg);
+    color: var(--success-color);
+}
+
+.post-push-status.failed {
+    background: var(--error-bg);
+    color: var(--error-color);
+}
+
+.post-actions {
+    display: flex;
+    gap: var(--space-2);
+    align-items: center;
+}
+
+.post-actions .btn {
+    font-size: var(--font-size-sm);
+    padding: var(--space-2) var(--space-3);
+    min-height: 32px;
+    border-radius: var(--radius-md);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-1);
+    line-height: 1;
+}
+
+.post-actions .btn .icon {
+    font-size: var(--font-size-base);
+    width: 16px;
+    height: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ==================== 底部状态栏 ==================== */
+.app-footer {
+    background: var(--bg-primary);
+    border-top: 1px solid var(--border-color);
+    padding: var(--space-3) var(--space-6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    min-height: 48px;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+    flex: 1;
+}
+
+.footer-center {
+    text-align: center;
+}
+
+.footer-right {
+    text-align: right;
+}
+
+/* ==================== 模态框系统 ==================== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1040;
+    display: none;
+    backdrop-filter: blur(4px);
+}
+
+.modal-overlay.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1050;
+    display: none;
+    max-width: 90vw;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal.active {
+    display: block;
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -60%);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.modal-content {
+    background: var(--bg-primary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-4);
+    min-width: 480px;
+}
+
+.modal-header {
+    padding: var(--space-6);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+}
+
+.btn-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text-secondary);
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    transition: var(--transition-all);
+}
+
+.btn-close:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+.modal-body {
+    padding: var(--space-6);
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.modal-footer {
+    padding: var(--space-6);
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-3);
+}
+
+/* 设置表单 */
+.setting-section {
+    margin-bottom: var(--space-8);
+}
+
+.setting-section h4 {
+    color: var(--text-primary);
+    margin-bottom: var(--space-4);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    padding-bottom: var(--space-2);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.setting-group {
+    margin-bottom: var(--space-4);
+}
+
+.setting-group label {
+    display: block;
+    margin-bottom: var(--space-2);
+    font-weight: var(--font-weight-medium);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+}
+
+.setting-group input[type="text"],
+.setting-group input[type="password"],
+.setting-group input[type="url"],
+.setting-group input[type="number"] {
+    width: 100%;
+    padding: var(--space-3);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: var(--font-size-base);
+    font-family: var(--font-primary);
+    transition: var(--transition-all);
+}
+
+.setting-group input:focus {
+    outline: none;
+    border-color: var(--reddit-orange);
+    box-shadow: 0 0 0 1px var(--reddit-orange);
+}
+
+.setting-group input[type="checkbox"] {
+    margin-right: var(--space-2);
+    accent-color: var(--reddit-orange);
+}
+
+/* 帮助内容 */
+.help-section {
+    margin-bottom: var(--space-6);
+}
+
+.help-section h4 {
+    color: var(--text-primary);
+    margin-bottom: var(--space-3);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+}
+
+.help-section ol,
+.help-section ul {
+    padding-left: var(--space-6);
+    margin-bottom: var(--space-3);
+}
+
+.help-section li {
+    margin-bottom: var(--space-2);
+    line-height: var(--line-height-relaxed);
+}
+
+.help-section kbd {
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 2px 6px;
+    font-size: var(--font-size-xs);
+    font-family: var(--font-mono);
+    font-weight: var(--font-weight-medium);
+}
+
+.help-section a {
+    color: var(--reddit-blue);
+    text-decoration: none;
+}
+
+.help-section a:hover {
+    color: var(--reddit-blue-hover);
+    text-decoration: underline;
+}
+
+/* ==================== 进度模态框 ==================== */
+.progress-modal-content {
+    min-width: 600px;
+    max-width: 800px;
+}
+
+.progress-controls {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.progress-content {
+    margin-bottom: var(--space-6);
+}
+
+.current-task {
+    margin-bottom: var(--space-4);
+    padding: var(--space-3);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+}
+
+.progress-bar-container {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+}
+
+.progress-bar {
+    flex: 1;
+    height: 24px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--reddit-orange), var(--reddit-orange-dark));
+    border-radius: var(--radius-full);
+    transition: width 0.3s ease;
+    width: 0%;
+}
+
+.progress-text {
+    font-weight: var(--font-weight-semibold);
+    min-width: 50px;
+    text-align: center;
+    font-size: var(--font-size-sm);
+}
+
+.progress-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+    padding: var(--space-3);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stat-label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+.stat-value {
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-primary);
+}
+
+.progress-status {
+    padding: var(--space-3);
+    background: var(--info-bg);
+    color: var(--info-color);
+    border-radius: var(--radius-md);
+    text-align: center;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+}
+
+.progress-status.processing {
+    background: var(--warning-bg);
+    color: var(--warning-color);
+}
+
+.progress-status.completed {
+    background: var(--success-bg);
+    color: var(--success-color);
+}
+
+.progress-status.error {
+    background: var(--error-bg);
+    color: var(--error-color);
+}
+
+.progress-log {
+    margin-top: var(--space-4);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+.progress-log summary {
+    padding: var(--space-3);
+    cursor: pointer;
+    font-weight: var(--font-weight-medium);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+
+.progress-log[open] summary {
+    border-bottom: 1px solid var(--border-color);
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+
+.log-content {
+    max-height: 200px;
+    overflow-y: auto;
+    padding: var(--space-3);
+    background: var(--bg-primary);
+    font-family: var(--font-mono);
+    font-size: var(--font-size-xs);
+}
+
+.log-entry {
+    margin-bottom: var(--space-1);
+    padding: var(--space-1) 0;
+    border-bottom: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    line-height: var(--line-height-normal);
+}
+
+.log-entry:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.log-entry.success {
+    color: var(--success-color);
+}
+
+.log-entry.error {
+    color: var(--error-color);
+}
+
+.log-entry.warning {
+    color: var(--warning-color);
+}
+
+/* ==================== 加载和通知 ==================== */
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+[data-theme="dark"] .loading-overlay {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.loading-overlay.active {
+    display: flex;
+}
+
+.loading-spinner {
+    text-align: center;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid var(--border-color);
+    border-top: 4px solid var(--reddit-orange);
+    border-radius: var(--radius-full);
+    animation: spin 1s linear infinite;
+    margin: 0 auto var(--space-4);
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-text {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+}
+
+/* 通知容器 */
+.notification-container {
+    position: fixed;
+    top: var(--space-6);
+    right: var(--space-6);
+    z-index: 1060;
+    max-width: 400px;
+}
+
+.notification {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-3);
+    padding: var(--space-3) var(--space-4);
+    margin-bottom: var(--space-3);
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    animation: slideIn 0.3s ease-out;
+    position: relative;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.notification.success {
+    border-left: 4px solid var(--success-color);
+}
+
+.notification.error {
+    border-left: 4px solid var(--error-color);
+}
+
+.notification.warning {
+    border-left: 4px solid var(--warning-color);
+}
+
+.notification.info {
+    border-left: 4px solid var(--info-color);
+}
+
+.notification-close {
+    position: absolute;
+    top: var(--space-2);
+    right: var(--space-2);
+    background: none;
+    border: none;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    font-size: var(--font-size-lg);
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+}
+
+.notification-close:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+/* ==================== 分页样式 ==================== */
+
+.pagination-container {
+    margin: 2rem 0;
+    padding: 1rem;
+    background: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.page-btn {
+    padding: 0.5rem 1rem;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.page-btn:hover:not(:disabled) {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+.page-btn:disabled {
+    background: var(--border-color);
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.page-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.page-info strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.page-stats {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* ==================== 响应式设计 ==================== */
+@media (max-width: 768px) {
+    .app-header {
+        padding: var(--space-3);
+        flex-direction: column;
+        gap: var(--space-3);
+        text-align: center;
+        height: auto;
+    }
+    
+    .status-bar {
+        padding: var(--space-3);
+        gap: var(--space-3);
+        justify-content: center;
+    }
+    
+    .status-item {
+        min-width: 80px;
+        flex-direction: column;
+        gap: var(--space-1);
+    }
+    
+    .control-section {
+        padding: var(--space-3);
+    }
+    
+    .input-group {
+        flex-direction: column;
+        height: auto;
+    }
+    
+    .search-btn {
+        min-width: auto;
+        height: 44px;
+    }
+    
+    .search-options {
+        flex-direction: column;
+        gap: var(--space-3);
+    }
+    
+    .time-range-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .toolbar {
+        padding: var(--space-3);
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-3);
+    }
+    
+    .toolbar-left,
+    .toolbar-center,
+    .toolbar-right {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .filter-bar {
+        padding: var(--space-3);
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-3);
+    }
+    
+    .filter-input {
+        width: 100%;
+        min-width: auto;
+    }
+    
+    .main-content {
+        padding: var(--space-3);
+    }
+    
+    .posts-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+    
+    .app-footer {
+        padding: var(--space-3);
+        flex-direction: column;
+        gap: var(--space-2);
+        text-align: center;
+    }
+    
+    .footer-left,
+    .footer-center,
+    .footer-right {
+        text-align: center;
+    }
+    
+    .modal-content {
+        min-width: auto;
+        width: 95vw;
+        margin: var(--space-3);
+    }
+    
+    .progress-modal-content {
+        min-width: auto;
+    }
+    
+    .notification-container {
+        top: var(--space-3);
+        right: var(--space-3);
+        left: var(--space-3);
+        max-width: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .btn-lg {
+        padding: var(--space-3) var(--space-4);
+        font-size: var(--font-size-base);
+    }
+    
+    .btn-text {
+        display: none;
+    }
+    
+    .empty-icon {
+        font-size: 64px;
+    }
+    
+    .progress-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==================== 智能时间选择器 ==================== */
+.time-range-group {
+    position: relative;
+}
+
+.time-range-selector {
+    position: relative;
+    width: 100%;
+}
+
+.time-range-display {
+    width: 100%;
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.time-range-display:hover {
+    border-color: var(--primary-color);
+}
+
+.time-range-display:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(255, 69, 0, 0.1);
+}
+
+.dropdown-icon {
+    font-size: 10px;
+    color: var(--text-secondary);
+    transition: transform 0.2s ease;
+}
+
+.time-range-display.active .dropdown-icon {
+    transform: rotate(180deg);
+}
+
+.time-range-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    z-index: 9999;
+    margin-top: 4px;
+    max-height: 400px;
+    overflow-y: auto;
+    min-width: 300px;
+}
+
+.quick-select-section,
+.custom-range-section {
+    padding: 16px;
+}
+
+.custom-range-section {
+    border-top: 1px solid #e1e5e9;
+}
+
+.section-title {
+    font-size: 11px;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.quick-select-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.quick-btn {
+    padding: 8px 12px;
+    border: 1px solid #e1e5e9;
+    border-radius: 6px;
+    background: #f8f9fa;
+    color: #333;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.quick-btn:hover {
+    background: #e9ecef;
+    border-color: #ff4500;
+}
+
+.quick-btn.active {
+    background: #ff4500;
+    color: white;
+    border-color: #ff4500;
+}
+
+.custom-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.date-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.date-input-group label {
+    font-size: var(--font-size-xs);
+    color: var(--text-secondary);
+    font-weight: var(--font-weight-medium);
+}
+
+.custom-date-input {
+    padding: var(--space-2);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+}
+
+.custom-date-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(255, 69, 0, 0.1);
+}
+
+.apply-custom-btn {
+    padding: var(--space-2) var(--space-4);
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.apply-custom-btn:hover {
+    background: var(--primary-hover);
+}
+
+.apply-custom-btn:disabled {
+    background: var(--text-tertiary);
+    cursor: not-allowed;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .quick-select-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .time-range-panel {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 90%;
+        max-width: 400px;
+        max-height: 70vh;
+    }
+}
+
+/* ==================== 打印样式 ==================== */
+@media print {
+    .app-header,
+    .status-bar,
+    .control-section,
+    .toolbar,
+    .filter-bar,
+    .app-footer,
+    .modal-overlay,
+    .modal,
+    .loading-overlay,
+    .notification-container {
+        display: none !important;
+    }
+    
+    .main-content {
+        padding: 0;
+    }
+    
+    .post-card {
+        break-inside: avoid;
+        margin-bottom: var(--space-4);
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    .post-actions {
+        display: none;
+    }
+}
+
+/* ==================== 历史爬取页面样式 ==================== */
+
+/* 子版块标签样式 */
+.subreddit-tab {
+    transition: all var(--transition-normal);
+    cursor: pointer;
+    user-select: none;
+}
+
+.subreddit-tab:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-2);
+}
+
+.subreddit-tab.active {
+    position: relative;
+}
+
+.subreddit-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 2px;
+    background: var(--reddit-orange);
+    border-radius: 1px;
+}
+
+/* 帖子列表卡片样式 */
+.post-item {
+    transition: all var(--transition-normal);
+    border-left: 3px solid transparent;
+}
+
+.post-item:hover {
+    border-left-color: var(--reddit-orange);
+    transform: translateX(2px);
+    box-shadow: var(--shadow-3);
+}
+
+.post-item .post-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.post-item .post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    font-size: var(--font-size-xs);
+    color: var(--text-secondary);
+}
+
+.post-item .post-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: var(--space-2);
+    margin: var(--space-3) 0;
+}
+
+.post-item .stat-item {
+    text-align: center;
+    padding: var(--space-2);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-md);
+}
+
+.post-item .stat-value {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-primary);
+}
+
+.post-item .stat-label {
+    font-size: var(--font-size-xs);
+    color: var(--text-secondary);
+    margin-top: var(--space-1);
+}
+
+/* 状态徽章样式 */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-medium);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-badge.pending {
+    background: var(--warning-bg);
+    color: var(--warning-color);
+    border: 1px solid var(--warning-color);
+}
+
+.status-badge.pushed {
+    background: var(--success-bg);
+    color: var(--success-color);
+    border: 1px solid var(--success-color);
+}
+
+.status-badge.failed {
+    background: #FEF2F2;
+    color: #DC2626;
+    border: 1px solid #DC2626;
+}
+
+/* 分页控件样式 */
+.pagination-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-4);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+}
+
+.pagination-info {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+.pagination-buttons {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.pagination-btn {
+    padding: var(--space-2) var(--space-3);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.pagination-btn:hover:not(:disabled) {
+    background: var(--bg-hover);
+    border-color: var(--reddit-orange);
+    color: var(--reddit-orange);
+}
+
+.pagination-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pagination-btn.active {
+    background: var(--reddit-orange);
+    border-color: var(--reddit-orange);
+    color: white;
+}
+
+/* 筛选控件样式 */
+.filter-controls {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+}
+
+.filter-select {
+    padding: var(--space-2) var(--space-3);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+    cursor: pointer;
+    transition: border-color var(--transition-normal);
+}
+
+.filter-select:focus {
+    outline: none;
+    border-color: var(--reddit-orange);
+    box-shadow: 0 0 0 2px rgba(255, 69, 0, 0.1);
+}
+
+/* 加载状态样式 */
+.loading-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    border-top-color: var(--reddit-orange);
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* 空状态样式 */
+.empty-state {
+    text-align: center;
+    padding: var(--space-8);
+    color: var(--text-secondary);
+}
+
+.empty-state svg {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto var(--space-4);
+    opacity: 0.6;
+}
+
+.empty-state h3 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-medium);
+    margin-bottom: var(--space-2);
+    color: var(--text-primary);
+}
+
+.empty-state p {
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-relaxed);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .subreddit-tabs {
+        flex-wrap: wrap;
+        gap: var(--space-2);
+    }
+    
+    .subreddit-tab {
+        font-size: var(--font-size-xs);
+        padding: var(--space-2) var(--space-3);
+    }
+    
+    .post-item .post-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .pagination-controls {
+        flex-direction: column;
+        gap: var(--space-3);
+    }
+    
+    .filter-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+/* 深色主题适配 */
+[data-theme="dark"] .post-item {
+    background: var(--bg-secondary-dark);
+    border-color: var(--border-color-dark);
+}
+
+[data-theme="dark"] .post-item:hover {
+    background: var(--bg-tertiary-dark);
+}
+
+[data-theme="dark"] .status-badge.pending {
+    background: rgba(255, 133, 0, 0.1);
+    border-color: var(--warning-color);
+}
+
+[data-theme="dark"] .status-badge.pushed {
+    background: rgba(70, 209, 96, 0.1);
+    border-color: var(--success-color);
+}
+
+[data-theme="dark"] .status-badge.failed {
+    background: rgba(220, 38, 38, 0.1);
+    border-color: #DC2626;
+}

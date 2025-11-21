@@ -1,0 +1,14 @@
+{
+  "development": {
+    "backend_port": 5002,
+    "frontend_port": 8004
+  },
+  "production": {
+    "backend_port": 80,
+    "frontend_port": 80
+  },
+  "default": {
+    "backend_port": 5002,
+    "frontend_port": 8004
+  }
+}

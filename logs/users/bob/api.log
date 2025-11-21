@@ -1,0 +1,73 @@
+2025-10-22 20:05:14,338 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-10-22 20:05:14,387 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-10-22 20:05:15,192 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-10-22 20:05:15,192 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-10-22 20:05:15,192 - backend.app - INFO - Reddit爬虫初始化成功
+2025-10-22 20:05:15,192 - backend.app - INFO - Reddit爬虫初始化成功
+2025-10-22 20:05:15,193 - backend.app - INFO - 飞书推送初始化成功
+2025-10-22 20:05:15,193 - backend.app - INFO - 飞书推送初始化成功
+2025-10-22 20:05:15,193 - backend.app - INFO - 任务调度器已禁用
+2025-10-22 20:05:15,193 - backend.app - INFO - 任务调度器已禁用
+2025-10-22 20:05:54,697 - backend.app - INFO - 📥 接收到爬取请求: {'subreddit': 'lego', 'limit': 2}
+2025-10-22 20:05:54,698 - backend.app - INFO - 🔧 解析后的参数: subreddit=lego, sort_type=hot, limit=2, include_comments=True
+2025-10-22 20:05:54,698 - backend.app - INFO - ⏰ 时间参数: time_range=None, time_filter=week
+2025-10-22 20:05:54,698 - backend.app - INFO - 📋 使用传统时间过滤器爬取 r/lego (过滤器: week)
+2025-10-22 20:05:54,699 - backend.reddit_crawler - INFO - 开始爬取 r/lego - hot (week) - 限制 2
+2025-10-22 20:05:57,460 - backend.reddit_crawler - INFO - 成功爬取 2 个帖子从 r/lego
+2025-10-22 20:05:57,472 - backend.database - INFO - 批量保存帖子完成: 新增 2, 更新 0
+2025-10-22 20:05:57,472 - backend.reddit_crawler - INFO - 开始爬取帖子 1nw2gne 的所有评论
+2025-10-22 20:05:57,896 - backend.reddit_crawler - INFO - 评论爬取完成: 5 条评论
+2025-10-22 20:05:57,899 - backend.database - INFO - 保存评论完成 1nw2gne: 5 条新评论
+2025-10-22 20:05:57,902 - backend.reddit_crawler - INFO - 开始爬取帖子 1od4rbw 的所有评论
+2025-10-22 20:05:59,932 - backend.reddit_crawler - INFO - 评论爬取完成: 29 条评论
+2025-10-22 20:05:59,936 - backend.database - INFO - 保存评论完成 1od4rbw: 29 条新评论
+2025-10-22 20:07:03,698 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-10-22 20:07:03,699 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-10-22 20:07:03,700 - backend.app - INFO - Reddit爬虫初始化成功
+2025-10-22 20:07:03,701 - backend.app - INFO - 飞书推送初始化成功
+2025-10-22 20:07:03,701 - backend.app - INFO - 任务调度器已禁用
+2025-10-22 20:07:03,793 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-10-22 20:07:03,794 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-10-22 20:07:03,794 - backend.app - INFO - Reddit爬虫初始化成功
+2025-10-22 20:07:03,794 - backend.app - INFO - 飞书推送初始化成功
+2025-10-22 20:07:03,794 - backend.app - INFO - 任务调度器已禁用
+2025-10-31 14:37:44,693 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-10-31 14:37:44,695 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-10-31 14:37:45,522 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-10-31 14:37:45,522 - backend.app - INFO - Reddit爬虫初始化成功
+2025-10-31 14:37:45,522 - backend.app - INFO - 飞书推送初始化成功
+2025-10-31 14:37:45,522 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-10-31 14:37:45,522 - backend.app - INFO - 任务调度器已禁用
+2025-10-31 14:37:45,523 - backend.app - INFO - Reddit爬虫初始化成功
+2025-10-31 14:37:45,523 - backend.app - INFO - 飞书推送初始化成功
+2025-10-31 14:37:45,523 - backend.app - INFO - 任务调度器已禁用
+2025-11-18 11:03:31,672 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-18 11:03:31,673 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-18 11:03:32,527 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-18 11:03:32,528 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-18 11:03:32,531 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-18 11:03:32,531 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-18 11:03:32,531 - backend.app - INFO - 飞书推送初始化成功
+2025-11-18 11:03:32,532 - backend.app - INFO - 飞书推送初始化成功
+2025-11-18 11:03:32,532 - backend.app - INFO - 任务调度器已禁用
+2025-11-18 11:03:32,532 - backend.app - INFO - 任务调度器已禁用
+2025-11-19 13:35:51,052 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-19 13:35:51,056 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-19 13:35:51,894 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-19 13:35:51,894 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-19 13:35:51,895 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-19 13:35:51,895 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-19 13:35:51,895 - backend.app - INFO - 飞书推送初始化成功
+2025-11-19 13:35:51,896 - backend.app - INFO - 飞书推送初始化成功
+2025-11-19 13:35:51,896 - backend.app - INFO - 任务调度器已禁用
+2025-11-19 13:35:51,896 - backend.app - INFO - 任务调度器已禁用
+2025-11-21 11:23:50,004 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-21 11:23:50,013 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-21 11:23:50,938 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-21 11:23:50,938 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-21 11:23:50,939 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-21 11:23:50,939 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-21 11:23:50,940 - backend.app - INFO - 飞书推送初始化成功
+2025-11-21 11:23:50,940 - backend.app - INFO - 任务调度器已禁用
+2025-11-21 11:23:50,940 - backend.app - INFO - 飞书推送初始化成功
+2025-11-21 11:23:50,940 - backend.app - INFO - 任务调度器已禁用

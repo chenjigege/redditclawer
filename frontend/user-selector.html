@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reddit爬虫 - 用户选择</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #333;
+            margin: 0 0 10px 0;
+            font-size: 28px;
+        }
+        .header p {
+            color: #666;
+            margin: 0;
+        }
+        .user-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .user-item {
+            margin-bottom: 15px;
+        }
+        .user-link {
+            display: block;
+            padding: 15px 20px;
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+        }
+        .user-link:hover {
+            background: #e9ecef;
+            border-color: #667eea;
+            transform: translateY(-2px);
+        }
+        .user-name {
+            font-weight: 600;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        .user-info {
+            font-size: 14px;
+            color: #666;
+        }
+        .add-user {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .add-user-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.3s ease;
+        }
+        .add-user-btn:hover {
+            background: #5a6fd8;
+        }
+        .admin-panel {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e9ecef;
+        }
+        .admin-panel h3 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .admin-link {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #dc3545;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+            margin-right: 10px;
+        }
+        .admin-link:hover {
+            background: #c82333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Reddit爬虫</h1>
+            <p>请选择您的用户账户</p>
+        </div>
+        
+        <ul class="user-list" id="userList">
+            <!-- 用户列表将通过JavaScript动态加载 -->
+        </ul>
+        
+        <div class="add-user">
+            <button class="add-user-btn" onclick="addNewUser()">+ 添加新用户</button>
+        </div>
+        
+        <div class="admin-panel">
+            <h3>管理员</h3>
+            <a href="/admin" class="admin-link">管理面板</a>
+            <a href="/api/health" class="admin-link">系统状态</a>
+        </div>
+    </div>
+
+    <script>
+        // 加载用户列表
+        async function loadUsers() {
+            try {
+                const response = await fetch('/api/users');
+                const users = await response.json();
+                
+                const userList = document.getElementById('userList');
+                userList.innerHTML = '';
+                
+                users.forEach(user => {
+                    const li = document.createElement('li');
+                    li.className = 'user-item';
+                    li.innerHTML = `
+                        <a href="/user/${user.user_id}" class="user-link">
+                            <div class="user-name">${user.user_name || user.user_id}</div>
+                            <div class="user-info">端口: ${user.port || '5002'} | 创建时间: ${user.created_at || '未知'}</div>
+                        </a>
+                    `;
+                    userList.appendChild(li);
+                });
+            } catch (error) {
+                console.error('加载用户列表失败:', error);
+                document.getElementById('userList').innerHTML = '<li>加载用户列表失败</li>';
+            }
+        }
+        
+        // 添加新用户
+        function addNewUser() {
+            const userName = prompt('请输入用户名:');
+            if (userName) {
+                const port = prompt('请输入端口号 (5002-5010):', '5002');
+                if (port) {
+                    // 创建新用户
+                    fetch('/api/users', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            user_id: userName.toLowerCase(),
+                            user_name: userName,
+                            port: parseInt(port)
+                        })
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.success) {
+                            alert('用户创建成功！');
+                            loadUsers();
+                        } else {
+                            alert('创建失败: ' + data.error);
+                        }
+                    })
+                    .catch(error => {
+                        alert('创建失败: ' + error.message);
+                    });
+                }
+            }
+        }
+        
+        // 页面加载时获取用户列表
+        loadUsers();
+    </script>
+</body>
+</html>
+
+
+
+
+

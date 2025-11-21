@@ -1,0 +1,447 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus - Project Management Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+      .scrollbar::-webkit-scrollbar { width: 6px; }
+      .scrollbar::-webkit-scrollbar-thumb { background: rgba(255,255,255,.2); border-radius: 3px; }
+    </style>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=IBM+Plex+Serif:wght@300;400;500;600;700&amp;family=IBM+Plex+Mono:wght@300;400;500;600;700&amp;family=Inter&amp;display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=IBM+Plex+Serif:wght@300;400;500;600;700&amp;family=IBM+Plex+Mono:wght@300;400;500;600;700&amp;family=Inter&amp;display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=IBM+Plex+Serif:wght@300;400;500;600;700&amp;family=IBM+Plex+Mono:wght@300;400;500;600;700&amp;family=Inter&amp;display=swap" rel="stylesheet">
+    </head>
+    <body class="bg-zinc-900 text-zinc-100 scrollbar">
+    <!-- Wrapper -->
+    <div class="min-h-screen flex flex-col lg:flex-row">
+      <!-- Sidebar -->
+      <aside class="bg-zinc-950 border-r border-zinc-800 lg:w-64 w-full lg:h-auto h-16 px-6 py-4 flex lg:flex-col items-center lg:items-stretch gap-6">
+        <!-- Logo & Collapse -->
+        <div class="flex items-center justify-between w-full">
+          <div class="flex items-center gap-2 text-2xl font-semibold tracking-tight text-orange-400">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rainbow" class="lucide lucide-rainbow lucide-circle-slash-2 lucide-zap w-[24px] h-[24px]" style="color: rgb(251, 146, 60);"><path d="M22 17a10 10 0 0 0-20 0"></path><path d="M6 17a6 6 0 0 1 12 0"></path><path d="M10 17a2 2 0 0 1 4 0"></path></svg>
+            <span class="hidden lg:inline font-normal tracking-tight">Nexus</span>
+          </div>
+          <button class="lg:hidden" id="mobileMenuBtn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu w-6 h-6 text-zinc-400"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg></button>
+        </div>
+        <!-- Nav -->
+        <nav id="mobileMenu" class="lg:flex flex-col gap-2 hidden lg:block w-full flex-1">
+          <span class="uppercase text-xs font-medium text-zinc-500 mt-4 lg:mt-0 tracking-wide">Workspace</span>
+          <a href="#" class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-sm font-medium bg-orange-950 text-orange-400 border border-orange-800">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="home" class="lucide lucide-home w-4 h-4"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> Overview
+          </a>
+          <a href="#" class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-sm font-medium hover:bg-zinc-800 text-zinc-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="folder" class="lucide lucide-folder w-4 h-4"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg> Projects
+            <span class="ml-auto text-[10px] font-medium bg-zinc-100 text-zinc-900 rounded-full py-0.5 px-2">8</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-sm font-medium hover:bg-zinc-800 text-zinc-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock" class="lucide lucide-clock w-4 h-4"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Timeline
+          </a>
+          <a href="#" class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-sm font-medium hover:bg-zinc-800 text-zinc-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pie-chart" class="lucide lucide-pie-chart w-4 h-4"><path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"></path><path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path></svg> Reports
+          </a>
+          <a href="#" class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-sm font-medium hover:bg-zinc-800 text-zinc-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-check" class="lucide lucide-user-check w-4 h-4"><path d="m16 11 2 2 4-4"></path><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg> Team
+          </a>
+          <span class="uppercase text-xs font-medium text-zinc-500 mt-6 tracking-wide">Account</span>
+          <a href="#" class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-sm font-medium hover:bg-zinc-800 text-zinc-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sliders" class="lucide lucide-sliders w-4 h-4"><line x1="4" x2="4" y1="21" y2="14"></line><line x1="4" x2="4" y1="10" y2="3"></line><line x1="12" x2="12" y1="21" y2="12"></line><line x1="12" x2="12" y1="8" y2="3"></line><line x1="20" x2="20" y1="21" y2="16"></line><line x1="20" x2="20" y1="12" y2="3"></line><line x1="2" x2="6" y1="14" y2="14"></line><line x1="10" x2="14" y1="8" y2="8"></line><line x1="18" x2="22" y1="16" y2="16"></line></svg> Preferences
+          </a>
+          <a href="#" class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-sm font-medium hover:bg-zinc-800 text-zinc-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="help-circle" class="lucide lucide-help-circle w-4 h-4"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg> Support
+          </a>
+          <a href="#" class="flex items-center gap-3 py-2.5 px-3 rounded-lg text-sm font-medium hover:bg-zinc-800 text-zinc-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="log-out" class="lucide lucide-log-out w-4 h-4"><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path></svg> Sign Out
+          </a>
+          
+          <!-- Active Session - Moved to bottom of sidebar -->
+          <div class="mt-auto bg-gradient-to-br from-orange-600 to-indigo-700 text-white rounded-xl p-4">
+            <h3 class="font-medium mb-3">Active Session</h3>
+            <div id="timer" class="text-xl font-semibold mb-4 font-mono">02:34:52</div>
+            <div class="flex gap-2">
+              <button id="pauseBtn" class="flex-1 bg-white bg-opacity-20 hover:bg-opacity-30 p-2 rounded-lg flex items-center justify-center gap-1 text-xs font-medium transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pause" class="lucide lucide-pause w-3 h-3"><rect x="14" y="4" width="4" height="16" rx="1"></rect><rect x="6" y="4" width="4" height="16" rx="1"></rect></svg> Pause
+              </button>
+              <button id="stopBtn" class="flex-1 bg-white bg-opacity-20 hover:bg-opacity-30 p-2 rounded-lg flex items-center justify-center gap-1 text-xs font-medium transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="square" class="lucide lucide-square w-3 h-3"><rect width="18" height="18" x="3" y="3" rx="2"></rect></svg> Stop
+              </button>
+            </div>
+          </div>
+          
+          <!-- Promo -->
+          <div class="mt-4 bg-gradient-to-br from-purple-600 to-indigo-700 rounded-xl p-4 text-white">
+            <div class="flex items-center gap-2 mb-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rocket" class="lucide lucide-rocket w-5 h-5"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
+              <span class="font-medium">Upgrade to Pro</span>
+            </div>
+            <p class="text-xs text-purple-100 mb-4">Unlock advanced features and unlimited projects</p>
+            <button class="w-full text-xs bg-white text-purple-700 font-medium rounded-lg px-4 py-2">Upgrade Now</button>
+          </div>
+        </nav>
+      </aside>
+      
+      <!-- Main -->
+      <main class="flex-1 p-4 lg:p-8 overflow-y-auto">
+        <!-- Topbar -->
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
+          <!-- Search -->
+          <div class="flex-1 max-w-md relative">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="search" class="lucide lucide-search w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-zinc-500"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+            <input type="text" placeholder="Search projects, tasks..." class="w-full pl-10 pr-20 py-2.5 rounded-lg border border-zinc-700 bg-zinc-800 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent text-zinc-100 placeholder-zinc-400">
+            <div class="absolute right-3 top-1/2 -translate-y-1/2">
+              <span class="hidden md:inline text-xs font-medium text-zinc-500 bg-zinc-700 rounded px-2 py-1">⌘K</span>
+            </div>
+          </div>
+          <!-- Icons & Profile -->
+          <div class="flex items-center gap-3">
+            <button class="relative p-2 rounded-lg hover:bg-zinc-800 transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="message-square" class="lucide lucide-message-square w-5 h-5 text-zinc-400"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            </button>
+            <button class="relative p-2 rounded-lg hover:bg-zinc-800 transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bell" class="lucide lucide-bell w-5 h-5 text-zinc-400"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg>
+              <span class="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full"></span>
+            </button>
+            <div class="flex items-center gap-3 pl-3 border-l border-zinc-700">
+              <img src="https://images.unsplash.com/photo-1511929825537-516974a253df?w=1080&amp;q=80" alt="avatar" class="w-9 h-9 object-cover rounded-full">
+              <div class="hidden md:block">
+                <p class="text-sm font-medium leading-none text-zinc-100">Sarah Chen</p>
+                <span class="text-xs text-zinc-400">sarah@nexus.app</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Heading -->
+        <div class="mb-8">
+          <h1 class="text-3xl font-semibold tracking-tight text-zinc-100">Project Overview</h1>
+          <p class="text-zinc-400 mt-2">Track progress and manage your team's workflow efficiently.</p>
+        </div>
+        
+        <!-- Controls -->
+        <div class="flex flex-wrap gap-3 mb-8">
+          <button class="flex items-center gap-2 bg-orange-600 hover:bg-orange-700 text-white rounded-lg px-4 py-2.5 text-sm font-medium transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus" class="lucide lucide-plus w-4 h-4"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg> New Project
+          </button>
+          <button class="border border-zinc-700 hover:bg-zinc-800 text-zinc-300 rounded-lg px-4 py-2.5 text-sm font-medium transition-colors">Import</button>
+          <button class="border border-zinc-700 hover:bg-zinc-800 text-zinc-300 rounded-lg px-4 py-2.5 text-sm font-medium transition-colors">Export</button>
+        </div>
+        
+        <!-- Stats Grid -->
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 mb-8">
+          <!-- Card -->
+          <div class="relative overflow-hidden text-white bg-[url(https://images.unsplash.com/photo-1638072536413-61c5c62b652e?w=1080&amp;q=80)] bg-cover rounded-xl pt-6 pr-6 pb-6 pl-6">
+            <div class="flex items-center justify-between mb-4">
+              <p class="text-sm font-medium text-orange-100">Active Projects</p>
+              <div class="p-2 bg-white bg-opacity-20 rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="briefcase" class="lucide lucide-briefcase w-4 h-4"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+              </div>
+            </div>
+            <h2 class="text-3xl font-semibold mb-2">18</h2>
+            <span class="text-xs text-orange-100 flex items-center gap-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trending-up" class="lucide lucide-trending-up w-3 h-3"><path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path></svg> +12% from last month
+            </span>
+          </div>
+          
+          <!-- Card -->
+          <div class="bg-zinc-800 bg-[url(https://images.unsplash.com/photo-1719432268911-f3ef8b7bd5ec?w=1080&amp;q=80)] bg-cover border-zinc-700 border rounded-xl pt-6 pr-6 pb-6 pl-6">
+            <div class="flex items-center justify-between mb-4">
+              <p class="text-sm font-medium text-zinc-400">Completed</p>
+              <div class="p-2 bg-green-900 rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle" class="lucide lucide-check-circle w-4 h-4 text-green-400"><path d="M21.801 10A10 10 0 1 1 17 3.335"></path><path d="m9 11 3 3L22 4"></path></svg>
+              </div>
+            </div>
+            <h2 class="text-3xl font-semibold mb-2 text-zinc-100">42</h2>
+            <span class="text-xs text-green-400 flex items-center gap-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trending-up" class="lucide lucide-trending-up w-3 h-3"><path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path></svg> +8% increase
+            </span>
+          </div>
+          
+          <!-- Card -->
+          <div class="bg-zinc-800 bg-[url(https://images.unsplash.com/photo-1637825891028-564f672aa42c?w=1080&amp;q=80)] bg-cover border-zinc-700 border rounded-xl pt-6 pr-6 pb-6 pl-6">
+            <div class="flex items-center justify-between mb-4">
+              <p class="text-sm font-medium text-zinc-400">In Progress</p>
+              <div class="p-2 bg-amber-900 rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock" class="lucide lucide-clock w-4 h-4 text-amber-400"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+            </div>
+            <h2 class="text-3xl font-semibold mb-2 text-zinc-100">26</h2>
+            <span class="text-xs text-amber-400 flex items-center gap-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trending-up" class="lucide lucide-trending-up w-3 h-3"><path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path></svg> +15% active
+            </span>
+          </div>
+          
+          <!-- Card -->
+          <div class="bg-zinc-800 bg-[url(https://images.unsplash.com/photo-1678581231067-644dddeca6dc?w=1080&amp;q=80)] bg-cover border-zinc-700 border rounded-xl pt-6 pr-6 pb-6 pl-6">
+            <div class="flex items-center justify-between mb-4">
+              <p class="text-sm font-medium text-zinc-400">On Hold</p>
+              <div class="p-2 bg-zinc-700 rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pause-circle" class="lucide lucide-pause-circle w-4 h-4 text-zinc-400"><circle cx="12" cy="12" r="10"></circle><line x1="10" x2="10" y1="15" y2="9"></line><line x1="14" x2="14" y1="15" y2="9"></line></svg>
+              </div>
+            </div>
+            <h2 class="text-3xl font-semibold mb-2 text-zinc-100">4</h2>
+            <span class="text-xs text-zinc-500">Awaiting review</span>
+          </div>
+        </div>
+        
+        <!-- Analytics & Side Widgets -->
+        <div class="grid gap-6 lg:grid-cols-3 mb-8">
+          <!-- Analytics -->
+          <div class="lg:col-span-2 space-y-6">
+            <!-- Project Analytics -->
+            <div class="bg-zinc-800 rounded-xl p-6 border border-zinc-700">
+              <div class="flex items-center justify-between mb-6">
+                <h3 class="font-semibold text-zinc-100">Weekly Progress</h3>
+                <select class="text-sm border border-zinc-700 bg-zinc-800 text-zinc-300 rounded-lg px-3 py-1.5">
+                  <option>This Week</option>
+                  <option>Last Week</option>
+                  <option>This Month</option>
+                </select>
+              </div>
+              <div class="flex justify-between items-end h-48 gap-4">
+                <div class="flex flex-col items-center gap-2 flex-1">
+                  <div class="w-full h-20 rounded-t-lg bg-zinc-700 relative"></div>
+                  <span class="text-xs text-zinc-500">Mon</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 flex-1">
+                  <div class="w-full h-32 rounded-t-lg bg-orange-500 relative">
+                    <span class="absolute -top-6 left-1/2 -translate-x-1/2 text-xs font-medium text-zinc-300">68%</span>
+                  </div>
+                  <span class="text-xs text-zinc-500">Tue</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 flex-1">
+                  <div class="w-full h-40 rounded-t-lg bg-orange-600"></div>
+                  <span class="text-xs text-zinc-500">Wed</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 flex-1">
+                  <div class="w-full h-36 rounded-t-lg bg-orange-700"></div>
+                  <span class="text-xs text-zinc-500">Thu</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 flex-1">
+                  <div class="w-full h-28 rounded-t-lg bg-orange-400"></div>
+                  <span class="text-xs text-zinc-500">Fri</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 flex-1">
+                  <div class="w-full h-16 rounded-t-lg bg-zinc-600"></div>
+                  <span class="text-xs text-zinc-500">Sat</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 flex-1">
+                  <div class="w-full h-24 rounded-t-lg bg-zinc-600"></div>
+                  <span class="text-xs text-zinc-500">Sun</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Team Activity -->
+            <div class="bg-zinc-800 rounded-xl p-6 border border-zinc-700">
+              <div class="flex items-center justify-between mb-6">
+                <h3 class="font-semibold text-zinc-100">Team Activity</h3>
+                <button class="flex items-center gap-1 border border-zinc-700 text-zinc-300 rounded-lg px-3 py-1.5 text-xs font-medium hover:bg-zinc-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-plus" class="lucide lucide-user-plus w-3 h-3"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><line x1="19" x2="19" y1="8" y2="14"></line><line x1="22" x2="16" y1="11" y2="11"></line></svg> Invite
+                </button>
+              </div>
+              <div class="space-y-4">
+                <!-- Member -->
+                <div class="flex items-center gap-4">
+                  <img src="https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=1080&amp;q=80" class="w-10 h-10 object-cover rounded-full" alt="">
+                  <div class="flex-1 min-w-0">
+                    <p class="text-sm font-medium text-zinc-100">Elena Rodriguez</p>
+                    <span class="text-xs text-zinc-400 truncate">Completed API integration for payment system</span>
+                  </div>
+                  <span class="text-xs bg-green-900 text-green-400 font-medium px-2 py-1 rounded-full">Done</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <img src="https://images.unsplash.com/photo-1474176857210-7287d38d27c6?w=1080&amp;q=80" class="w-10 h-10 object-cover rounded-full" alt="">
+                  <div class="flex-1 min-w-0">
+                    <p class="text-sm font-medium text-zinc-100">Marcus Thompson</p>
+                    <span class="text-xs text-zinc-400 truncate">Working on user dashboard redesign</span>
+                  </div>
+                  <span class="text-xs bg-orange-900 text-orange-400 font-medium px-2 py-1 rounded-full">Active</span>
+                </div>
+                <div class="flex gap-4 items-center">
+                  <img src="https://images.unsplash.com/photo-1507101105822-7472b28e22ac?w=1080&amp;q=80" class="w-10 h-10 object-cover rounded-full" alt="">
+                  <div class="flex-1 min-w-0">
+                    <p class="text-sm font-medium text-zinc-100">Sophia Kim</p>
+                    <span class="text-xs text-zinc-400 truncate">Optimizing database queries for better performance</span>
+                  </div>
+                  <span class="text-xs bg-green-900 text-green-400 font-medium px-2 py-1 rounded-full">Done</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <img src="https://images.unsplash.com/photo-1531750026848-8ada78f641c2?w=1080&amp;q=80" class="w-10 h-10 object-cover rounded-full" alt="">
+                  <div class="flex-1 min-w-0">
+                    <p class="text-sm font-medium text-zinc-100">James Wilson</p>
+                    <span class="text-xs text-zinc-400 truncate">Setting up CI/CD pipeline for deployment</span>
+                  </div>
+                  <span class="text-xs bg-amber-900 text-amber-400 font-medium px-2 py-1 rounded-full">Review</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right Column -->
+          <div class="space-y-6">
+            <!-- Schedule -->
+            <div class="bg-zinc-800 rounded-xl p-6 border border-zinc-700">
+              <h3 class="font-semibold text-zinc-100 mb-4">Upcoming</h3>
+              <div class="space-y-4">
+                <div class="p-3 bg-orange-950 rounded-lg border border-orange-800">
+                  <p class="text-sm font-medium text-zinc-100 mb-1">Design Review Meeting</p>
+                  <span class="text-xs text-zinc-400">Today • 2:00 PM - 3:30 PM</span>
+                  <div class="flex items-center gap-2 mt-2">
+                    <button class="flex items-center gap-1 bg-orange-600 hover:bg-orange-700 text-white rounded-md px-3 py-1.5 text-xs font-medium">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="video" class="lucide lucide-video w-3 h-3"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"></path><rect x="2" y="6" width="14" height="12" rx="2"></rect></svg> Join Call
+                    </button>
+                  </div>
+                </div>
+                <div class="p-3 bg-zinc-700 rounded-lg">
+                  <p class="text-sm font-medium text-zinc-100 mb-1">Sprint Planning</p>
+                  <span class="text-xs text-zinc-400">Tomorrow • 10:00 AM</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Recent Projects -->
+            <div class="bg-zinc-800 rounded-xl p-6 border border-zinc-700">
+              <div class="flex items-center justify-between mb-6">
+                <h3 class="font-semibold text-zinc-100">Recent Projects</h3>
+                <button class="flex items-center gap-1 border border-zinc-700 text-zinc-300 rounded-lg px-3 py-1.5 text-xs font-medium hover:bg-zinc-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus" class="lucide lucide-plus w-3 h-3"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg> Create
+                </button>
+              </div>
+              <ul class="space-y-4">
+                <li class="flex gap-3">
+                  <div class="p-2 bg-purple-900 rounded-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="smartphone" class="lucide lucide-smartphone w-4 h-4 text-purple-400"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-sm font-medium text-zinc-100">Mobile App Redesign</p>
+                    <span class="text-xs text-zinc-400">Due Dec 15, 2024</span>
+                  </div>
+                </li>
+                <li class="flex gap-3">
+                  <div class="p-2 bg-green-900 rounded-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="server" class="lucide lucide-server w-4 h-4 text-green-400"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect><rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect><line x1="6" x2="6.01" y1="6" y2="6"></line><line x1="6" x2="6.01" y1="18" y2="18"></line></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-sm font-medium text-zinc-100">API Documentation</p>
+                    <span class="text-xs text-zinc-400">Due Dec 20, 2024</span>
+                  </div>
+                </li>
+                <li class="flex gap-3">
+                  <div class="p-2 bg-orange-900 rounded-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="globe" class="lucide lucide-globe w-4 h-4 text-orange-400"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-sm font-medium text-zinc-100">Website Migration</p>
+                    <span class="text-xs text-zinc-400">Due Dec 25, 2024</span>
+                  </div>
+                </li>
+                <li class="flex gap-3">
+                  <div class="p-2 bg-orange-900 rounded-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield" class="lucide lucide-shield w-4 h-4 text-orange-400"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-sm font-medium text-zinc-100">Security Audit</p>
+                    <span class="text-xs text-zinc-400">Due Jan 5, 2025</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project Progress -->
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-zinc-800 rounded-xl p-6 border border-zinc-700">
+            <h3 class="font-semibold text-zinc-100 mb-6">Overall Progress</h3>
+            <div class="flex items-center gap-8">
+              <div class="relative">
+                <div class="w-32 h-32 rounded-full bg-zinc-700"></div>
+                <div class="absolute inset-0 rounded-full" style="background: conic-gradient(#2563eb 0% 73%, #374151 73% 100%);"></div>
+                <div class="absolute inset-3 bg-zinc-800 rounded-full flex items-center justify-center">
+                  <span class="text-xl font-semibold text-zinc-100">73%</span>
+                </div>
+              </div>
+              <ul class="space-y-3 text-sm">
+                <li class="flex items-center gap-3">
+                  <span class="w-3 h-3 bg-orange-600 rounded-full"></span> 
+                  <span class="text-zinc-300">Completed Tasks</span>
+                  <span class="ml-auto font-medium text-zinc-100">156</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-3 h-3 bg-amber-500 rounded-full"></span> 
+                  <span class="text-zinc-300">In Progress</span>
+                  <span class="ml-auto font-medium text-zinc-100">23</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-3 h-3 bg-zinc-500 rounded-full"></span> 
+                  <span class="text-zinc-300">Pending</span>
+                  <span class="ml-auto font-medium text-zinc-100">8</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="bg-zinc-800 rounded-xl p-6 border border-zinc-700">
+            <h3 class="font-semibold text-zinc-100 mb-6">Quick Actions</h3>
+            <div class="grid grid-cols-2 gap-3">
+              <button class="flex flex-col items-center gap-2 p-4 border border-zinc-700 rounded-lg hover:bg-zinc-700 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-plus" class="lucide lucide-file-plus w-6 h-6 text-orange-400"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M9 15h6"></path><path d="M12 18v-6"></path></svg>
+                <span class="text-sm font-medium text-zinc-300">New Task</span>
+              </button>
+              <button class="flex flex-col items-center gap-2 p-4 border border-zinc-700 rounded-lg hover:bg-zinc-700 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" class="lucide lucide-users w-6 h-6 text-green-400"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                <span class="text-sm font-medium text-zinc-300">Add Team</span>
+              </button>
+              <button class="flex flex-col items-center gap-2 p-4 border border-zinc-700 rounded-lg hover:bg-zinc-700 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar-plus" class="lucide lucide-calendar-plus w-6 h-6 text-purple-400"><path d="M16 19h6"></path><path d="M16 2v4"></path><path d="M19 16v6"></path><path d="M21 12.598V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.5"></path><path d="M3 10h18"></path><path d="M8 2v4"></path></svg>
+                <span class="text-sm font-medium text-zinc-300">Schedule</span>
+              </button>
+              <button class="flex flex-col items-center gap-2 p-4 border border-zinc-700 rounded-lg hover:bg-zinc-700 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-6 h-6 text-orange-400"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>
+                <span class="text-sm font-medium text-zinc-300">Export</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    
+    <script>
+      lucide.createIcons();
+    
+      // Mobile menu toggle
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.toggle('hidden');
+      });
+    
+      // Timer functionality
+      let seconds = 9252, running = true;
+      const timerEl = document.getElementById('timer');
+      function updateTimer() {
+        const h = String(Math.floor(seconds / 3600)).padStart(2,'0');
+        const m = String(Math.floor(seconds % 3600 / 60)).padStart(2,'0');
+        const s = String(seconds % 60).padStart(2,'0');
+        timerEl.textContent = `${h}:${m}:${s}`;
+      }
+      updateTimer();
+      let interval = setInterval(() => { if(running){ seconds++; updateTimer(); } }, 1000);
+      document.getElementById('pauseBtn').addEventListener('click', () => { running = !running; });
+      document.getElementById('stopBtn').addEventListener('click', () => { running = false; seconds = 0; updateTimer(); });
+    </script>
+    
+    </body></html>
+    Aura Logo
+    Made in Aura
+    
+    Meng To
+    
+    Remix
+    Preview
+    Code
+    
+    
+    
+    

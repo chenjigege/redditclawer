@@ -1,0 +1,54 @@
+# 云服务器网络优化版本
+FROM python:3.11-slim
+
+# 设置环境变量
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=on \
+    PIP_NO_CACHE_DIR=on \
+    PYTHONPATH=/app
+
+WORKDIR /app
+
+# 安装网络和SSL相关依赖
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl \
+    ca-certificates \
+    dnsutils \
+    iputils-ping \
+    && rm -rf /var/lib/apt/lists/* \
+    && apt-get clean
+
+# 配置DNS（使用公共DNS）
+RUN echo "nameserver 8.8.8.8" > /etc/resolv.conf && \
+    echo "nameserver 8.8.4.4" >> /etc/resolv.conf && \
+    echo "nameserver 1.1.1.1" >> /etc/resolv.conf
+
+# 复制requirements文件
+COPY requirements.txt ./
+
+# 安装Python依赖
+RUN pip install --no-cache-dir --only-binary=all -r requirements.txt || \
+    pip install --no-cache-dir -r requirements.txt
+
+# 复制应用代码
+COPY backend/ ./backend/
+COPY frontend/ ./frontend/
+COPY config/ ./config/
+COPY *.py ./
+
+# 创建必要目录
+RUN mkdir -p data logs exports
+
+# 设置权限
+RUN chmod -R 755 /app
+
+# 暴露端口
+EXPOSE 5002
+
+# 健康检查
+HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
+    CMD curl -f http://localhost:5002/api/health || exit 1
+
+# 启动命令
+CMD ["gunicorn", "-w", "2", "-b", "0.0.0.0:5002", "--timeout", "120", "--keep-alive", "5", "backend.app:app"]

@@ -1,0 +1,45 @@
+{
+  "reddit": {
+    "client_id": "hIJqub5rJ6r0dGL8u7x-Dg",
+    "client_secret": "Nq-9CaJHTdDk-A_d9qTd5o3XrE9WHw",
+    "user_agent": "reddit_crawler_bob/1.0"
+  },
+  "feishu": {
+    "webhook_url": "https://makeblock.feishu.cn/base/automation/webhook/event/BH8Jar25uwTSsnh80SSclP7tnGb",
+    "enabled": true,
+    "text_enabled": true
+  },
+  "crawler": {
+    "default_limit": 50,
+    "max_comments": 500,
+    "comment_depth": 5,
+    "request_delay": 2.0,
+    "retry_attempts": 3,
+    "subreddits": [
+      "lego"
+    ]
+  },
+  "scheduler": {
+    "enabled": false,
+    "only_weekly_task": true,
+    "auto_start": false,
+    "max_concurrent_tasks": 2,
+    "weekly_task_days": "tue,thu",
+    "weekly_task_time": "14:00",
+    "weekly_task_subreddit": "lego",
+    "weekly_task_max_posts": 50,
+    "weekly_task_include_comments": false,
+    "weekly_task_auto_push": false
+  },
+  "database": {
+    "path": "data/reddit.db",
+    "backup_enabled": true,
+    "backup_interval_days": 7
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/reddit_crawler.log",
+    "max_size_mb": 10,
+    "backup_count": 5
+  }
+}

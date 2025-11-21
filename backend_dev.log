@@ -1,0 +1,738 @@
+2025-11-03 19:38:30,192 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-03 19:38:30,192 - backend.app - INFO - 认证管理器初始化成功
+2025-11-03 19:38:30,192 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-03 19:38:30,192 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-03 19:38:30,192 - backend.app - INFO - 飞书推送初始化成功
+2025-11-03 19:38:30,195 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-03 19:38:30,195 - backend.scheduler - INFO - 仅设置每周任务: mon,wed,fri 11:00 r/xToolOfficial
+2025-11-03 19:38:30,195 - apscheduler.scheduler - INFO - Added job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据" to job store "default"
+2025-11-03 19:38:30,195 - apscheduler.scheduler - INFO - Scheduler started
+2025-11-03 19:38:30,195 - backend.scheduler - INFO - 任务调度器启动成功
+2025-11-03 19:38:30,195 - backend.scheduler - INFO - 当前安排的任务数量: 1
+2025-11-03 19:38:30,195 - backend.scheduler - INFO - 任务: 每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (ID: weekly_xtool_update), 下次运行: 2025-11-05 11:00:00+08:00
+2025-11-03 19:38:30,195 - backend.app - INFO - 任务调度器初始化成功
+============================================================
+🚀 本地开发服务器
+============================================================
+📍 前端: http://localhost:5002
+📍 API: http://localhost:5002/api
+📝 按 Ctrl+C 停止服务
+============================================================
+ * Serving Flask app 'backend.app'
+ * Debug mode: on
+2025-11-03 19:38:35,233 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://10.10.60.162:5002
+2025-11-03 19:38:35,234 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-03 19:38:35,237 - werkzeug - INFO -  * Restarting with stat
+2025-11-03 19:38:35,446 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-03 19:38:35,446 - backend.app - INFO - 认证管理器初始化成功
+2025-11-03 19:38:35,446 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-03 19:38:35,446 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-03 19:38:35,447 - backend.app - INFO - 飞书推送初始化成功
+2025-11-03 19:38:35,448 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-03 19:38:35,448 - backend.scheduler - INFO - 仅设置每周任务: mon,wed,fri 11:00 r/xToolOfficial
+2025-11-03 19:38:35,448 - apscheduler.scheduler - INFO - Added job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据" to job store "default"
+2025-11-03 19:38:35,448 - apscheduler.scheduler - INFO - Scheduler started
+2025-11-03 19:38:35,448 - backend.scheduler - INFO - 任务调度器启动成功
+2025-11-03 19:38:35,448 - backend.scheduler - INFO - 当前安排的任务数量: 1
+2025-11-03 19:38:35,448 - backend.scheduler - INFO - 任务: 每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (ID: weekly_xtool_update), 下次运行: 2025-11-05 11:00:00+08:00
+2025-11-03 19:38:35,448 - backend.app - INFO - 任务调度器初始化成功
+2025-11-03 19:38:35,463 - werkzeug - WARNING -  * Debugger is active!
+2025-11-03 19:38:35,468 - werkzeug - INFO -  * Debugger PIN: 129-265-385
+2025-11-03 19:38:44,700 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:38:44] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:38:44,710 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:38:44,711 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:38:44] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:39:14,711 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:39:14] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:39:14,719 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:39:14,720 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:39:14] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:39:16,822 - werkzeug - INFO -  * Detected change in '/Users/ithpnb04254/Downloads/cursor/reddit-crawler/backend/database.py', reloading
+============================================================
+🚀 本地开发服务器
+============================================================
+📍 前端: http://localhost:5002
+📍 API: http://localhost:5002/api
+📝 按 Ctrl+C 停止服务
+============================================================
+2025-11-03 19:39:16,854 - werkzeug - INFO -  * Restarting with stat
+2025-11-03 19:39:17,379 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-03 19:39:17,379 - backend.app - INFO - 认证管理器初始化成功
+2025-11-03 19:39:17,380 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-03 19:39:17,380 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-03 19:39:17,380 - backend.app - INFO - 飞书推送初始化成功
+2025-11-03 19:39:17,382 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-03 19:39:17,382 - backend.scheduler - INFO - 仅设置每周任务: mon,wed,fri 11:00 r/xToolOfficial
+2025-11-03 19:39:17,383 - apscheduler.scheduler - INFO - Added job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据" to job store "default"
+2025-11-03 19:39:17,383 - apscheduler.scheduler - INFO - Scheduler started
+2025-11-03 19:39:17,383 - backend.scheduler - INFO - 任务调度器启动成功
+2025-11-03 19:39:17,383 - backend.scheduler - INFO - 当前安排的任务数量: 1
+2025-11-03 19:39:17,383 - backend.scheduler - INFO - 任务: 每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (ID: weekly_xtool_update), 下次运行: 2025-11-05 11:00:00+08:00
+2025-11-03 19:39:17,383 - backend.app - INFO - 任务调度器初始化成功
+2025-11-03 19:39:17,400 - werkzeug - WARNING -  * Debugger is active!
+2025-11-03 19:39:17,407 - werkzeug - INFO -  * Debugger PIN: 129-265-385
+2025-11-03 19:39:22,520 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:39:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:39:22,522 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:39:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:39:22,527 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:39:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:39:22,530 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:39:22,531 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:39:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:39:44,697 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:39:44] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:39:44,709 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:39:44,710 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:39:44] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:40:14,706 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:40:14] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:40:14,713 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:40:14,714 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:40:14] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:40:22,497 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:40:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:40:22,498 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:40:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:40:22,506 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:40:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:40:22,512 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:40:22,514 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:40:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:40:44,725 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:40:44] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:40:44,734 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:40:44,735 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:40:44] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:41:14,721 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:41:14] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:41:14,728 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:41:14,729 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:41:14] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:41:22,502 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:41:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:41:22,503 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:41:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:41:22,510 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:41:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:41:22,513 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:41:22,514 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:41:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:41:44,691 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:41:44] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:41:44,715 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:41:44,716 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:41:44] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:42:14,718 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:42:14] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:42:14,728 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:42:14,729 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:42:14] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:42:22,512 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:42:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:42:22,515 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:42:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:42:22,518 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:42:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:42:22,524 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:42:22,525 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:42:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:42:44,691 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:42:44] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:42:44,700 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:42:44,708 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:42:44] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:43:14,720 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:43:14] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:43:14,726 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:43:14,727 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:43:14] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:43:22,515 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:43:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:43:22,518 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:43:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:43:22,520 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:43:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:43:22,527 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:43:22,528 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:43:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:43:44,710 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:43:44] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:43:44,722 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:43:44,725 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:43:44] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:44:14,759 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:44:14] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:44:14,768 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:44:14,769 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:44:14] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:44:22,542 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:44:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:44:22,543 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:44:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:44:22,558 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:44:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:44:22,562 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:44:22,563 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:44:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:44:44,751 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:44:44] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:44:44,759 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:44:44,760 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:44:44] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:45:14,749 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:14] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:45:14,775 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:45:14,777 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:14] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:45:22,541 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:45:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:45:22,542 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:45:22,547 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:45:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:45:22,551 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:45:22,552 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:45:44,751 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:44] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:45:44,762 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:45:44,763 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:44] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:45:46,686 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:46] "GET / HTTP/1.1" 200 -
+2025-11-03 19:45:46,757 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-03 19:45:46,774 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:46] "GET /assets/js/reddit-api.js?v=1.7 HTTP/1.1" 200 -
+2025-11-03 19:45:46,775 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:46] "GET /assets/js/config.js?v=1.1 HTTP/1.1" 200 -
+2025-11-03 19:45:46,775 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:46] "GET /assets/js/auth.js?v=1.0 HTTP/1.1" 200 -
+2025-11-03 19:45:46,775 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:46] "GET /assets/js/app.js?v=2.0 HTTP/1.1" 200 -
+2025-11-03 19:45:46,776 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:46] "GET /assets/js/config-manager.js?v=1.1 HTTP/1.1" 200 -
+2025-11-03 19:45:47,377 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:45:47,377 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:45:47,377 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /assets/js/port-config.js HTTP/1.1" 200 -
+2025-11-03 19:45:47,559 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:45:47,560 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:45:47,563 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/auth/me HTTP/1.1" 200 -
+2025-11-03 19:45:47,565 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:45:47,565 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:45:47,566 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:45:47,567 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:45:47,593 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:45:47,598 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:45:47,599 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:45:47,600 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:45:47,603 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /api/crawl-history?limit=20 HTTP/1.1" 200 -
+2025-11-03 19:45:47,721 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:47] "GET /favicon.ico HTTP/1.1" 200 -
+2025-11-03 19:45:48,130 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:48] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:45:48,170 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:45:48,170 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:48] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:45:49,507 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:49] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:45:49,707 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:45:49,707 - backend.database - INFO - 参数: [1]
+2025-11-03 19:45:49,707 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:45:49,708 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:45:49,708 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:45:49,708 - backend.database - INFO - get_posts_count 返回: 104
+2025-11-03 19:45:49,709 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:49] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:45:49,712 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:45:49,712 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:45:49,713 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:45:49,713 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:45:49,713 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:45:49,713 - backend.database - INFO - get_posts_count 返回: 96
+2025-11-03 19:45:49,717 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:49] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:45:49,720 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:45:49,720 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:45:49,721 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:45:49,721 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:45:49,721 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:45:49,721 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:45:49,722 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:49] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:45:49,729 - backend.database - INFO - 返回 3 个subreddit
+2025-11-03 19:45:49,729 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:45:49,729 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:49] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:45:49,729 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:45:49,729 - backend.database - INFO - get_posts_count 返回: 104
+2025-11-03 19:45:49,731 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:49] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:45:49,731 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:45:49,733 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:45:49,735 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:45:49] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:46:04,133 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:46:04,133 - backend.app - INFO - 用户 chenji@makeblock.com 使用默认Reddit配置
+2025-11-03 19:46:04,133 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:46:04,135 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-03 19:46:04,135 - backend.app - INFO - 🔍 用户 chenji@makeblock.com 搜索请求: type=global, query='paper card', limit=5
+2025-11-03 19:46:04,136 - backend.reddit_crawler - INFO - 全站搜索帖子: 'paper card' (limit=5)
+2025-11-03 19:46:04,136 - backend.reddit_crawler - INFO - 搜索帖子: r/all - 'paper card' (limit=5)
+2025-11-03 19:46:05,684 - backend.reddit_crawler - INFO - 搜索完成: 5 个帖子
+2025-11-03 19:46:05,688 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:05] "POST /api/search/posts HTTP/1.1" 200 -
+2025-11-03 19:46:10,717 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:10] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:46:10,876 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:46:10,876 - backend.database - INFO - 参数: [1]
+2025-11-03 19:46:10,876 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:46:10,877 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:46:10,877 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:46:10,877 - backend.database - INFO - get_posts_count 返回: 104
+2025-11-03 19:46:10,878 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:10] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:46:10,881 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:46:10,881 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:46:10,882 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:46:10,882 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:46:10,882 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:46:10,883 - backend.database - INFO - get_posts_count 返回: 96
+2025-11-03 19:46:10,883 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:10] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:46:10,887 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:46:10,887 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:46:10,887 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:46:10,888 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:46:10,888 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:46:10,888 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:46:10,888 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:10] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:46:10,897 - backend.database - INFO - 返回 3 个subreddit
+2025-11-03 19:46:10,898 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:10] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:46:10,900 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:46:10,900 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:46:10,900 - backend.database - INFO - get_posts_count 返回: 104
+2025-11-03 19:46:10,901 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:10] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:46:10,902 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:46:10,903 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:46:10,904 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:10] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:46:15,261 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:46:15,261 - backend.database - INFO - 参数: [1]
+2025-11-03 19:46:15,261 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:46:15,262 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:46:15,262 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:46:15,262 - backend.database - INFO - get_posts_count 返回: 104
+2025-11-03 19:46:15,263 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:15] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:46:15,270 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:46:15,271 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:46:15,271 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:46:15,272 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:46:15,272 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:46:15,272 - backend.database - INFO - get_posts_count 返回: 96
+2025-11-03 19:46:15,272 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:15] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:46:15,282 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:46:15,282 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:46:15,283 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:46:15,283 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:46:15,283 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:46:15,283 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:46:15,284 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:15] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:46:15,307 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:46:15,307 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:46:15,308 - backend.database - INFO - 返回 3 个subreddit
+2025-11-03 19:46:15,308 - backend.database - INFO - get_posts_count 返回: 104
+2025-11-03 19:46:15,309 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:15] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:46:15,315 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:46:15,319 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:15] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:46:15,320 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:46:15,322 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:15] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:46:17,578 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:17] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:46:17,592 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:46:17,594 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:17] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:46:21,403 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:46:21,403 - backend.app - INFO - 用户 chenji@makeblock.com 使用默认Reddit配置
+2025-11-03 19:46:21,404 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:46:21,405 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-03 19:46:21,406 - backend.app - INFO - 🔍 用户 chenji@makeblock.com 搜索请求: type=global, query='paper card', limit=5
+2025-11-03 19:46:21,406 - backend.reddit_crawler - INFO - 全站搜索帖子: 'paper card' (limit=5)
+2025-11-03 19:46:21,406 - backend.reddit_crawler - INFO - 搜索帖子: r/all - 'paper card' (limit=5)
+2025-11-03 19:46:22,544 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:46:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:46:22,549 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:46:22,553 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:46:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:46:22,562 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:46:22,564 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:46:22,922 - backend.reddit_crawler - INFO - 搜索完成: 5 个帖子
+2025-11-03 19:46:22,929 - backend.database - INFO - 用户 2 批量保存帖子完成: 新增 5, 更新 0
+2025-11-03 19:46:22,929 - backend.app - INFO - 保存了 5 个新帖子到数据库
+2025-11-03 19:46:22,930 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:22] "POST /api/search/posts HTTP/1.1" 200 -
+2025-11-03 19:46:24,327 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:24] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:46:24,522 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:46:24,522 - backend.database - INFO - 参数: [1]
+2025-11-03 19:46:24,523 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:46:24,523 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:46:24,524 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:46:24,524 - backend.database - INFO - get_posts_count 返回: 109
+2025-11-03 19:46:24,524 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:24] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:46:24,527 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:46:24,527 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:46:24,528 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:46:24,528 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:46:24,528 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:46:24,528 - backend.database - INFO - get_posts_count 返回: 101
+2025-11-03 19:46:24,529 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:24] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:46:24,535 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:46:24,535 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:46:24,536 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:46:24,536 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:46:24,537 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:46:24,537 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:46:24,537 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:24] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:46:24,546 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:46:24,546 - backend.database - INFO - 返回 8 个subreddit
+2025-11-03 19:46:24,546 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:46:24,546 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:24] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:46:24,547 - backend.database - INFO - get_posts_count 返回: 109
+2025-11-03 19:46:24,548 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:46:24,549 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:24] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:46:24,550 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:46:24,552 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:24] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:46:47,618 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:47] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:46:47,627 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:46:47,629 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:46:47] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:47:17,595 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:47:17] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:47:17,603 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:47:17,609 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:47:17] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:47:22,558 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:47:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:47:22,558 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:47:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:47:22,561 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:47:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:47:22,563 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:47:22,564 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:47:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:47:47,585 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:47:47] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:47:47,597 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:47:47,600 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:47:47] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:48:17,587 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:48:17] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:48:17,594 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:48:17,594 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:48:17] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:48:22,539 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:48:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:48:22,543 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:48:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:48:22,548 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:48:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:48:22,549 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:48:22,550 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:48:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:48:47,611 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:48:47] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:48:47,624 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:48:47,626 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:48:47] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:49:17,617 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:49:17] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:49:17,628 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:49:17,629 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:49:17] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:49:22,552 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:49:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:49:22,557 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:49:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:49:22,558 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:49:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:49:22,565 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:49:22,566 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:49:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:49:47,610 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:49:47] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:49:47,619 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:49:47,635 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:49:47] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:50:17,613 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:17] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:50:17,626 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:50:17,627 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:17] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:50:22,551 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:50:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:50:22,563 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:50:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:50:22,569 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:50:22,579 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:50:22,580 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:50:47,590 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:47] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:50:47,601 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:50:47,603 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:47] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:50:50,202 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:50:50,398 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:50:50,399 - backend.database - INFO - 参数: [1]
+2025-11-03 19:50:50,399 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:50:50,399 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:50:50,399 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:50:50,399 - backend.database - INFO - get_posts_count 返回: 109
+2025-11-03 19:50:50,400 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:50:50,403 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:50:50,403 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:50:50,403 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:50:50,403 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:50:50,404 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:50:50,404 - backend.database - INFO - get_posts_count 返回: 101
+2025-11-03 19:50:50,404 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:50:50,407 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:50:50,408 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:50:50,408 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:50:50,411 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:50:50,424 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:50:50,424 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:50:50,424 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:50:50,433 - backend.database - INFO - 返回 8 个subreddit
+2025-11-03 19:50:50,433 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:50:50,433 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:50:50,434 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:50:50,434 - backend.database - INFO - get_posts_count 返回: 109
+2025-11-03 19:50:50,436 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:50:50,436 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:50:50,438 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:50:50,440 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:50:50,730 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:50:50,927 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:50:50,928 - backend.database - INFO - 参数: [1]
+2025-11-03 19:50:50,928 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:50:50,928 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:50:50,929 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:50:50,929 - backend.database - INFO - get_posts_count 返回: 109
+2025-11-03 19:50:50,929 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:50:50,932 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:50:50,933 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:50:50,933 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:50:50,933 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:50:50,934 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:50:50,934 - backend.database - INFO - get_posts_count 返回: 101
+2025-11-03 19:50:50,934 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:50:50,936 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:50:50,936 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:50:50,937 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:50:50,959 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:50:50,959 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:50:50,959 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:50:50,959 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:50:50,969 - backend.database - INFO - 返回 8 个subreddit
+2025-11-03 19:50:50,969 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:50:50,969 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:50:50,969 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:50:50,970 - backend.database - INFO - get_posts_count 返回: 109
+2025-11-03 19:50:50,971 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:50:50,972 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:50:50,973 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:50:50,975 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:50:50] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:51:17,596 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:51:17] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:51:17,607 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:51:17,609 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:51:17] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:51:22,558 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:51:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:51:22,561 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:51:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:51:22,571 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:51:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:51:22,579 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:51:22,581 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:51:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:51:47,600 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:51:47] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:51:47,607 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:51:47,608 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:51:47] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:52:17,609 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:17] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:52:17,629 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:52:17,631 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:17] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:52:22,554 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:52:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:52:22,556 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:52:22,563 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:52:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:52:22,567 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:52:22,568 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:52:28,351 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET / HTTP/1.1" 200 -
+2025-11-03 19:52:28,403 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /assets/js/auth.js?v=1.0 HTTP/1.1" 200 -
+2025-11-03 19:52:28,404 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /assets/js/app.js?v=2.0 HTTP/1.1" 200 -
+2025-11-03 19:52:28,406 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /assets/js/config.js?v=1.1 HTTP/1.1" 200 -
+2025-11-03 19:52:28,406 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /assets/js/config-manager.js?v=1.1 HTTP/1.1" 200 -
+2025-11-03 19:52:28,409 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /assets/js/reddit-api.js?v=1.7 HTTP/1.1" 200 -
+2025-11-03 19:52:28,743 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /assets/js/port-config.js HTTP/1.1" 200 -
+2025-11-03 19:52:28,745 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:52:28,746 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:52:28,859 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:52:28,859 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:52:28,861 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/auth/me HTTP/1.1" 200 -
+2025-11-03 19:52:28,893 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:52:28,895 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:52:28,895 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:52:28,896 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:52:28,918 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/config/ports HTTP/1.1" 200 -
+2025-11-03 19:52:28,919 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:52:28,920 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:52:28,921 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:52:28,924 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:28] "GET /api/crawl-history?limit=20 HTTP/1.1" 200 -
+2025-11-03 19:52:29,014 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:29] "GET /favicon.ico HTTP/1.1" 200 -
+2025-11-03 19:52:29,426 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:29] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:52:29,431 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:52:29,432 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:29] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:52:32,406 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:32] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:52:32,603 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:52:32,603 - backend.database - INFO - 参数: [1]
+2025-11-03 19:52:32,604 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:52:32,604 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:52:32,605 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:52:32,605 - backend.database - INFO - get_posts_count 返回: 109
+2025-11-03 19:52:32,605 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:32] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:52:32,610 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:52:32,611 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:52:32,616 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:52:32,617 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:52:32,617 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:52:32,617 - backend.database - INFO - get_posts_count 返回: 101
+2025-11-03 19:52:32,619 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:32] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:52:32,624 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:52:32,624 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:52:32,624 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:52:32,625 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:52:32,625 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:52:32,625 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:52:32,625 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:32] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:52:32,636 - backend.database - INFO - 返回 8 个subreddit
+2025-11-03 19:52:32,636 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:32] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:52:32,637 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:52:32,637 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:52:32,637 - backend.database - INFO - get_posts_count 返回: 109
+2025-11-03 19:52:32,639 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:52:32,639 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:32] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:52:32,641 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:52:32,643 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:32] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:52:52,635 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:52:52,636 - backend.app - INFO - 用户 chenji@makeblock.com 使用默认Reddit配置
+2025-11-03 19:52:52,636 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:52:52,637 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-03 19:52:52,638 - backend.app - INFO - 🔍 用户 chenji@makeblock.com 搜索请求: type=global, query='accelaser', limit=10
+2025-11-03 19:52:52,638 - backend.reddit_crawler - INFO - 全站搜索帖子: 'accelaser' (limit=10)
+2025-11-03 19:52:52,638 - backend.reddit_crawler - INFO - 搜索帖子: r/all - 'accelaser' (limit=10)
+2025-11-03 19:52:57,690 - backend.reddit_crawler - INFO - 搜索完成: 10 个帖子
+2025-11-03 19:52:57,704 - backend.database - INFO - 用户 2 批量保存帖子完成: 新增 10, 更新 0
+2025-11-03 19:52:57,704 - backend.app - INFO - 保存了 10 个新帖子到数据库
+2025-11-03 19:52:57,706 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:57] "POST /api/search/posts HTTP/1.1" 200 -
+2025-11-03 19:52:58,906 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:58] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:52:58,912 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:52:58,913 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:52:58] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:53:01,868 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:01] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:53:02,047 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:53:02,048 - backend.database - INFO - 参数: [1]
+2025-11-03 19:53:02,048 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:53:02,049 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:53:02,049 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:53:02,049 - backend.database - INFO - get_posts_count 返回: 119
+2025-11-03 19:53:02,050 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:02] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:53:02,057 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:53:02,058 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:53:02,058 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:53:02,059 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:53:02,059 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:53:02,059 - backend.database - INFO - get_posts_count 返回: 111
+2025-11-03 19:53:02,060 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:02] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:53:02,068 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:53:02,068 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:53:02,069 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:53:02,069 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:53:02,069 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:53:02,069 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:53:02,073 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:02] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:53:02,087 - backend.database - INFO - 返回 13 个subreddit
+2025-11-03 19:53:02,088 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:02] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:53:02,088 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:53:02,088 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:53:02,088 - backend.database - INFO - get_posts_count 返回: 119
+2025-11-03 19:53:02,089 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:53:02,090 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:02] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:53:02,091 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:53:02,093 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:02] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:53:09,838 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:09] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:53:10,038 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:53:10,038 - backend.database - INFO - 参数: [1]
+2025-11-03 19:53:10,039 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:53:10,040 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:53:10,040 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:53:10,040 - backend.database - INFO - get_posts_count 返回: 119
+2025-11-03 19:53:10,040 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:10] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:53:10,048 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:53:10,048 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:53:10,049 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:53:10,049 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:53:10,050 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:53:10,050 - backend.database - INFO - get_posts_count 返回: 111
+2025-11-03 19:53:10,050 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:10] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:53:10,057 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:53:10,057 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:53:10,057 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:53:10,058 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:53:10,058 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:53:10,058 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:53:10,058 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:10] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:53:10,096 - backend.database - INFO - 返回 13 个subreddit
+2025-11-03 19:53:10,097 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:10] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:53:10,097 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:53:10,098 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:53:10,098 - backend.database - INFO - get_posts_count 返回: 119
+2025-11-03 19:53:10,100 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:53:10,101 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:10] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:53:10,103 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:53:10,105 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:10] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:53:22,581 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:53:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:53:22,582 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:53:22,589 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:53:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:53:22,598 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:53:22,600 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:53:24,012 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:53:24,013 - backend.app - INFO - 用户 chenji@makeblock.com 使用默认Reddit配置
+2025-11-03 19:53:24,014 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:53:24,015 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-03 19:53:24,015 - backend.app - INFO - 📥 用户 chenji@makeblock.com 接收到爬取请求: {'subreddit': 'lightburn', 'sort_type': 'hot', 'time_filter': 'week', 'limit': 25, 'include_comments': True}
+2025-11-03 19:53:24,015 - backend.app - INFO - 🔧 解析后的参数: subreddit=lightburn, sort_type=hot, limit=25, include_comments=True
+2025-11-03 19:53:24,015 - backend.app - INFO - ⏰ 时间参数: time_range=None, time_filter=week
+2025-11-03 19:53:24,015 - backend.app - INFO - 📋 使用传统时间过滤器爬取 r/lightburn (过滤器: week)
+2025-11-03 19:53:24,015 - backend.reddit_crawler - INFO - 开始爬取 r/lightburn - hot (week) - 限制 25
+2025-11-03 19:53:28,905 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:28] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:53:28,916 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:53:28,918 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:28] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:53:31,784 - backend.reddit_crawler - INFO - 成功爬取 25 个帖子从 r/lightburn
+2025-11-03 19:53:31,801 - backend.database - INFO - 用户 2 批量保存帖子完成: 新增 25, 更新 0
+2025-11-03 19:53:31,801 - backend.reddit_crawler - INFO - 开始爬取帖子 mjzr7j 的所有评论
+2025-11-03 19:53:32,332 - backend.reddit_crawler - INFO - 评论爬取完成: 18 条评论
+2025-11-03 19:53:32,336 - backend.database - INFO - 保存评论完成 mjzr7j: 18 条新评论
+2025-11-03 19:53:32,336 - backend.reddit_crawler - INFO - 开始爬取帖子 1olbo77 的所有评论
+2025-11-03 19:53:33,167 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-11-03 19:53:33,170 - backend.database - INFO - 保存评论完成 1olbo77: 4 条新评论
+2025-11-03 19:53:33,170 - backend.reddit_crawler - INFO - 开始爬取帖子 1oksq5f 的所有评论
+2025-11-03 19:53:34,137 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-11-03 19:53:34,138 - backend.database - INFO - 保存评论完成 1oksq5f: 1 条新评论
+2025-11-03 19:53:34,139 - backend.reddit_crawler - INFO - 开始爬取帖子 1okcmp4 的所有评论
+2025-11-03 19:53:35,305 - backend.reddit_crawler - INFO - 评论爬取完成: 36 条评论
+2025-11-03 19:53:35,308 - backend.database - INFO - 保存评论完成 1okcmp4: 36 条新评论
+2025-11-03 19:53:35,308 - backend.reddit_crawler - INFO - 开始爬取帖子 1okwlge 的所有评论
+2025-11-03 19:53:36,433 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-03 19:53:36,435 - backend.database - INFO - 保存评论完成 1okwlge: 0 条新评论
+2025-11-03 19:53:36,435 - backend.reddit_crawler - INFO - 开始爬取帖子 1ok0pwc 的所有评论
+2025-11-03 19:53:37,144 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-11-03 19:53:37,146 - backend.database - INFO - 保存评论完成 1ok0pwc: 2 条新评论
+2025-11-03 19:53:37,146 - backend.reddit_crawler - INFO - 开始爬取帖子 1oj91yy 的所有评论
+2025-11-03 19:53:38,168 - backend.reddit_crawler - INFO - 评论爬取完成: 3 条评论
+2025-11-03 19:53:38,170 - backend.database - INFO - 保存评论完成 1oj91yy: 3 条新评论
+2025-11-03 19:53:38,171 - backend.reddit_crawler - INFO - 开始爬取帖子 1oiwq6k 的所有评论
+2025-11-03 19:53:39,499 - backend.reddit_crawler - INFO - 评论爬取完成: 7 条评论
+2025-11-03 19:53:39,502 - backend.database - INFO - 保存评论完成 1oiwq6k: 7 条新评论
+2025-11-03 19:53:39,502 - backend.reddit_crawler - INFO - 开始爬取帖子 1oio0rs 的所有评论
+2025-11-03 19:53:40,227 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-11-03 19:53:40,230 - backend.database - INFO - 保存评论完成 1oio0rs: 4 条新评论
+2025-11-03 19:53:40,230 - backend.reddit_crawler - INFO - 开始爬取帖子 1ogfxum 的所有评论
+2025-11-03 19:53:40,808 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:40] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:53:40,994 - backend.database - INFO - 执行SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:53:40,994 - backend.database - INFO - 参数: [1]
+2025-11-03 19:53:40,995 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:53:40,996 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:53:40,996 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:53:40,996 - backend.database - INFO - get_posts_count 返回: 144
+2025-11-03 19:53:40,996 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:40] "GET /api/posts?limit=1 HTTP/1.1" 200 -
+2025-11-03 19:53:41,003 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:53:41,004 - backend.database - INFO - 参数: ['pending', 1]
+2025-11-03 19:53:41,004 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:53:41,005 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:53:41,005 - backend.database - INFO - get_posts_count 参数: ['pending']
+2025-11-03 19:53:41,005 - backend.database - INFO - get_posts_count 返回: 136
+2025-11-03 19:53:41,006 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:41] "GET /api/posts?push_status=pending&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:53:41,013 - backend.database - INFO - 执行SQL: SELECT * FROM posts WHERE push_status = ? ORDER BY created_utc DESC LIMIT ?
+2025-11-03 19:53:41,014 - backend.database - INFO - 参数: ['pushed', 1]
+2025-11-03 19:53:41,014 - backend.database - INFO - 返回 1 条记录
+2025-11-03 19:53:41,015 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts WHERE push_status = ?
+2025-11-03 19:53:41,015 - backend.database - INFO - get_posts_count 参数: ['pushed']
+2025-11-03 19:53:41,015 - backend.database - INFO - get_posts_count 返回: 8
+2025-11-03 19:53:41,016 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:41] "GET /api/posts?push_status=pushed&limit=1 HTTP/1.1" 200 -
+2025-11-03 19:53:41,030 - backend.database - INFO - 返回 13 个subreddit
+2025-11-03 19:53:41,030 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:41] "GET /api/subreddits HTTP/1.1" 200 -
+2025-11-03 19:53:41,032 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:53:41,032 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:53:41,033 - backend.database - INFO - get_posts_count 返回: 144
+2025-11-03 19:53:41,033 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:41] "GET /api/crawl-history?limit=20&view=detailed HTTP/1.1" 200 -
+2025-11-03 19:53:41,034 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:53:41,034 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:53:41,037 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:41] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:53:41,159 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-11-03 19:53:41,161 - backend.database - INFO - 保存评论完成 1ogfxum: 1 条新评论
+2025-11-03 19:53:41,161 - backend.reddit_crawler - INFO - 开始爬取帖子 1ofubui 的所有评论
+2025-11-03 19:53:42,211 - backend.reddit_crawler - INFO - 评论爬取完成: 5 条评论
+2025-11-03 19:53:42,213 - backend.database - INFO - 保存评论完成 1ofubui: 5 条新评论
+2025-11-03 19:53:42,213 - backend.reddit_crawler - INFO - 开始爬取帖子 1ofdshz 的所有评论
+2025-11-03 19:53:43,192 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-11-03 19:53:43,193 - backend.database - INFO - 保存评论完成 1ofdshz: 4 条新评论
+2025-11-03 19:53:43,193 - backend.reddit_crawler - INFO - 开始爬取帖子 1oeuu4o 的所有评论
+2025-11-03 19:53:44,208 - backend.reddit_crawler - INFO - 评论爬取完成: 8 条评论
+2025-11-03 19:53:44,211 - backend.database - INFO - 保存评论完成 1oeuu4o: 8 条新评论
+2025-11-03 19:53:44,211 - backend.reddit_crawler - INFO - 开始爬取帖子 1oeke6j 的所有评论
+2025-11-03 19:53:45,201 - backend.reddit_crawler - INFO - 评论爬取完成: 7 条评论
+2025-11-03 19:53:45,202 - backend.database - INFO - 保存评论完成 1oeke6j: 7 条新评论
+2025-11-03 19:53:45,202 - backend.reddit_crawler - INFO - 开始爬取帖子 1od4384 的所有评论
+2025-11-03 19:53:46,213 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-11-03 19:53:46,216 - backend.database - INFO - 保存评论完成 1od4384: 2 条新评论
+2025-11-03 19:53:46,216 - backend.reddit_crawler - INFO - 开始爬取帖子 1octo24 的所有评论
+2025-11-03 19:53:47,010 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1on02p1
+2025-11-03 19:53:47,013 - backend.database - ERROR - 记录推送日志失败: table push_logs has no column named user_id
+2025-11-03 19:53:47,018 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:47] "POST /api/push/single/1on02p1 HTTP/1.1" 200 -
+2025-11-03 19:53:47,034 - backend.database - INFO - get_posts_count SQL: SELECT COUNT(*) as count FROM posts
+2025-11-03 19:53:47,034 - backend.database - INFO - get_posts_count 参数: []
+2025-11-03 19:53:47,034 - backend.database - INFO - get_posts_count 返回: 144
+2025-11-03 19:53:47,035 - backend.database - INFO - 执行分页SQL: SELECT * FROM posts ORDER BY created_utc DESC LIMIT ? OFFSET ?, 参数: [50, 0]
+2025-11-03 19:53:47,037 - backend.database - INFO - 返回 50 条记录 (第 1 页)
+2025-11-03 19:53:47,040 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:47] "GET /api/posts?order_by=created_utc+DESC&page=1&per_page=50 HTTP/1.1" 200 -
+2025-11-03 19:53:47,258 - backend.reddit_crawler - INFO - 评论爬取完成: 3 条评论
+2025-11-03 19:53:47,259 - backend.database - INFO - 保存评论完成 1octo24: 3 条新评论
+2025-11-03 19:53:47,260 - backend.reddit_crawler - INFO - 开始爬取帖子 1ocjdmg 的所有评论
+2025-11-03 19:53:48,192 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-11-03 19:53:48,193 - backend.database - INFO - 保存评论完成 1ocjdmg: 4 条新评论
+2025-11-03 19:53:48,193 - backend.reddit_crawler - INFO - 开始爬取帖子 1ocbugr 的所有评论
+2025-11-03 19:53:49,228 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-11-03 19:53:49,229 - backend.database - INFO - 保存评论完成 1ocbugr: 4 条新评论
+2025-11-03 19:53:49,229 - backend.reddit_crawler - INFO - 开始爬取帖子 1obvz3o 的所有评论
+2025-11-03 19:53:50,243 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-03 19:53:50,245 - backend.database - INFO - 保存评论完成 1obvz3o: 0 条新评论
+2025-11-03 19:53:50,245 - backend.reddit_crawler - INFO - 开始爬取帖子 1oam0e9 的所有评论
+2025-11-03 19:53:51,243 - backend.reddit_crawler - INFO - 评论爬取完成: 10 条评论
+2025-11-03 19:53:51,245 - backend.database - INFO - 保存评论完成 1oam0e9: 10 条新评论
+2025-11-03 19:53:51,245 - backend.reddit_crawler - INFO - 开始爬取帖子 1oaqia4 的所有评论
+2025-11-03 19:53:52,214 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-11-03 19:53:52,216 - backend.database - INFO - 保存评论完成 1oaqia4: 1 条新评论
+2025-11-03 19:53:52,216 - backend.reddit_crawler - INFO - 开始爬取帖子 1o9utwl 的所有评论
+2025-11-03 19:53:53,429 - backend.reddit_crawler - INFO - 评论爬取完成: 10 条评论
+2025-11-03 19:53:53,431 - backend.database - INFO - 保存评论完成 1o9utwl: 10 条新评论
+2025-11-03 19:53:53,431 - backend.reddit_crawler - INFO - 开始爬取帖子 1o94cxz 的所有评论
+2025-11-03 19:53:54,251 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-11-03 19:53:54,252 - backend.database - INFO - 保存评论完成 1o94cxz: 4 条新评论
+2025-11-03 19:53:54,253 - backend.reddit_crawler - INFO - 开始爬取帖子 1o92tw9 的所有评论
+2025-11-03 19:53:55,254 - backend.reddit_crawler - INFO - 评论爬取完成: 8 条评论
+2025-11-03 19:53:55,256 - backend.database - INFO - 保存评论完成 1o92tw9: 8 条新评论
+2025-11-03 19:53:55,256 - backend.reddit_crawler - INFO - 开始爬取帖子 1o8cgvz 的所有评论
+2025-11-03 19:53:56,250 - backend.reddit_crawler - INFO - 评论爬取完成: 6 条评论
+2025-11-03 19:53:56,252 - backend.database - INFO - 保存评论完成 1o8cgvz: 6 条新评论
+2025-11-03 19:53:56,257 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:56] "POST /api/crawl/subreddit HTTP/1.1" 200 -
+2025-11-03 19:53:56,287 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:56] "GET /api/crawl-history?limit=20 HTTP/1.1" 200 -
+2025-11-03 19:53:58,928 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:58] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:53:58,940 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:53:58,941 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:53:58] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:54:22,558 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:54:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:54:22,565 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:54:22] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:54:22,570 - werkzeug - INFO - 10.10.60.162 - - [03/Nov/2025 19:54:22] "[31m[1mGET /api/config HTTP/1.1[0m" 401 -
+2025-11-03 19:54:22,573 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:54:22,574 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:54:22] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:54:28,911 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:54:28] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:54:28,917 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:54:28,918 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:54:28] "GET /api/config HTTP/1.1" 200 -
+2025-11-03 19:54:58,944 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:54:58] "GET /api/health HTTP/1.1" 200 -
+2025-11-03 19:54:58,955 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-03 19:54:58,957 - werkzeug - INFO - 127.0.0.1 - - [03/Nov/2025 19:54:58] "GET /api/config HTTP/1.1" 200 -
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
