@@ -1992,7 +1992,7 @@ class RedditCrawlerApp {
             </div>
         `;
         
-        // 添加帖子列表
+        // 添加帖子列表（如果返回了posts数据）
         if (response.posts && Array.isArray(response.posts) && response.posts.length > 0) {
             resultsHTML += `
                 <div class="bg-zinc-700 rounded-lg p-4">
@@ -2038,6 +2038,15 @@ class RedditCrawlerApp {
             
             resultsHTML += `
                     </div>
+                </div>
+            `;
+        } else {
+            // 如果没有返回posts数据，提示用户可以通过其他方式查看
+            resultsHTML += `
+                <div class="bg-blue-900 bg-opacity-20 border border-blue-700 rounded-lg p-3 mt-3">
+                    <p class="text-xs text-blue-300">
+                        💡 提示: 帖子已保存到数据库，您可以在"帖子管理"页面查看所有爬取的帖子。
+                    </p>
                 </div>
             `;
         }

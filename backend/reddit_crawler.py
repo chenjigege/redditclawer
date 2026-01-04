@@ -115,13 +115,9 @@ class RedditCrawler:
                 }
             )
             
-            # 测试连接（跳过用户认证测试，只测试API连接）
-            try:
-                self.reddit.user.me()
-                logger.info("Reddit API连接成功（用户认证模式）")
-            except Exception:
-                # 如果用户认证失败，尝试只读模式
-                logger.info("Reddit API连接成功（只读模式）")
+            # 延迟测试连接 - 不在初始化时立即测试，避免云服务器环境下的超时问题
+            # 连接会在第一次实际使用时自动建立
+            logger.info("Reddit客户端初始化完成（延迟连接测试）")
             
         except prawcore.exceptions.ResponseException as e:
             logger.error(f"Reddit API认证失败: {e}")

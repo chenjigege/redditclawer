@@ -603,45 +603,91 @@ def crawl_subreddit():
             })
         
         # 保存帖子到数据库（带user_id）
-        new_count, updated_count = db.save_posts_batch(posts, user_id=user_id)
+        try:
+            logger.info(f"💾 开始保存 {len(posts)} 个帖子到数据库")
+            new_count, updated_count = db.save_posts_batch(posts, user_id=user_id)
+            logger.info(f"✅ 帖子保存完成: 新增 {new_count} 个, 更新 {updated_count} 个")
+        except Exception as save_error:
+            logger.error(f"❌ 保存帖子失败: {save_error}")
+            logger.error(traceback.format_exc())
+            # 即使保存失败，也继续处理，但记录错误
+            new_count, updated_count = 0, 0
         
         # 爬取评论
         comments_crawled = 0
         if include_comments:
-            for post in posts:
+            logger.info(f"💬 开始爬取评论 (共 {len(posts)} 个帖子)")
+            for idx, post in enumerate(posts, 1):
                 try:
                     comments = user_crawler.get_all_comments(post['id'])
                     # 始终保存（即使为0条，也会更新 comments_crawled 标记，避免重复漏抓）
                     saved_count = db.save_comments(post['id'], comments or [])
                     comments_crawled += len(comments or [])
+                    if idx % 10 == 0:
+                        logger.info(f"📊 评论爬取进度: {idx}/{len(posts)} 个帖子, 已爬取 {comments_crawled} 条评论")
                 except Exception as e:
-                    logger.error(f"爬取评论失败 {post['id']}: {e}")
+                    logger.error(f"❌ 爬取评论失败 {post['id']}: {e}")
+                    # 继续处理下一个帖子，不中断整个流程
         
-        # 记录爬取历史（带user_id）
-        db.record_crawl_history(
-            subreddit=subreddit,
-            crawl_type='manual',
-            posts_found=len(posts),
-            new_posts=new_count,
-            updated_posts=updated_count,
-            comments_crawled=comments_crawled,
-            success=True,
-            user_id=user_id
-        )
+        logger.info(f"✅ 评论爬取完成: 总计 {comments_crawled} 条评论")
         
+        # 记录爬取历史（带user_id）- 即使前面有错误也要记录
+        try:
+            db.record_crawl_history(
+                subreddit=subreddit,
+                crawl_type='manual',
+                posts_found=len(posts),
+                new_posts=new_count,
+                updated_posts=updated_count,
+                comments_crawled=comments_crawled,
+                success=True,
+                user_id=user_id
+            )
+            logger.info("✅ 爬取历史记录成功")
+        except Exception as history_error:
+            logger.error(f"❌ 记录爬取历史失败: {history_error}")
+            # 不影响返回结果
+        
+        # 返回结果 - 不返回完整的posts列表，避免JSON序列化时内存问题
+        # 如果前端需要帖子数据，可以通过 /api/posts 接口获取
+        logger.info(f"🎉 爬取完成: r/{subreddit}, {len(posts)} 个帖子, {comments_crawled} 条评论")
         return jsonify({
             'success': True,
             'message': f'成功爬取r/{subreddit}',
             'posts_found': len(posts),
             'new_posts': new_count,
             'updated_posts': updated_count,
-            'comments_crawled': comments_crawled,
-            'posts': posts  # 返回帖子列表
+            'comments_crawled': comments_crawled
+            # 移除 posts 字段，避免返回大量数据导致JSON序列化失败
+            # 前端可以通过 /api/posts?subreddit={subreddit} 获取帖子列表
         })
         
     except Exception as e:
-        logger.error(f"爬取subreddit失败: {e}")
-        return jsonify({'error': str(e)}), 500
+        error_msg = str(e)
+        logger.error(f"❌ 爬取subreddit失败: {error_msg}")
+        logger.error(traceback.format_exc())
+        
+        # 尝试记录失败历史
+        try:
+            if 'user_id' in locals() and 'subreddit' in locals():
+                db.record_crawl_history(
+                    subreddit=subreddit if 'subreddit' in locals() else 'unknown',
+                    crawl_type='manual',
+                    posts_found=0,
+                    new_posts=0,
+                    updated_posts=0,
+                    comments_crawled=0,
+                    success=False,
+                    error=error_msg[:500],  # 限制错误信息长度
+                    user_id=user_id if 'user_id' in locals() else 0
+                )
+        except:
+            pass  # 忽略记录历史时的错误
+        
+        return jsonify({
+            'error': error_msg,
+            'success': False
+        }), 500
 
 @app.route('/api/crawl/time-range', methods=['POST'])
 def crawl_time_range():
@@ -952,12 +998,28 @@ def api_search_posts():
             return jsonify({'error': 'Reddit配置不完整'}), 400
         
         # 创建临时爬虫实例（需要包含crawler配置）
+        # 注意：每次搜索都创建新实例以支持用户隔离配置
         config_manager.load_config()
         temp_config = {
             'reddit': reddit_config,
             'crawler': config_manager.config.get('crawler', {})
         }
-        user_crawler = RedditCrawler(temp_config)
+        
+        # 添加重试机制，避免云服务器环境下的初始化失败
+        max_init_retries = 2
+        user_crawler = None
+        for retry in range(max_init_retries):
+            try:
+                user_crawler = RedditCrawler(temp_config)
+                logger.info(f"✅ Reddit爬虫实例创建成功 (尝试 {retry + 1}/{max_init_retries})")
+                break
+            except Exception as init_error:
+                logger.warning(f"⚠️ Reddit爬虫实例创建失败 (尝试 {retry + 1}/{max_init_retries}): {init_error}")
+                if retry < max_init_retries - 1:
+                    import time
+                    time.sleep(1)  # 等待1秒后重试
+                else:
+                    raise Exception(f"无法初始化Reddit爬虫: {str(init_error)}")
         
         data = request.json
         query = data.get('query', '').strip()
@@ -974,46 +1036,67 @@ def api_search_posts():
         syntax = data.get('syntax', 'lucene')
         save_results = data.get('save_results', True)  # 默认保存搜索结果
         
-        logger.info(f"🔍 用户 {user['email']} 搜索请求: type={search_type}, query='{query}', limit={limit}")
+        logger.info(f"🔍 用户 {user['email']} 搜索请求: type={search_type}, query='{query}', limit={limit}, syntax={syntax}")
         
         posts = []
         search_target = ''
         
-        if search_type == 'global':
-            # 全站搜索
-            posts = user_crawler.search_posts_global(
-                query=query,
-                sort=sort,
-                time_filter=time_filter,
-                limit=limit,
-                syntax=syntax
-            )
-            search_target = 'all (全站搜索)'
-        elif search_type == 'multiple' and subreddit_names:
-            # 多subreddit搜索
-            posts = user_crawler.search_posts_multiple_subreddits(
-                subreddit_names=subreddit_names,
-                query=query,
-                sort=sort,
-                time_filter=time_filter,
-                limit=limit,
-                syntax=syntax
-            )
-            search_target = '+'.join(subreddit_names)
-        elif search_type == 'subreddit' and subreddit_names:
-            # 单个subreddit搜索
-            subreddit = subreddit_names[0] if subreddit_names else 'all'
-            posts = user_crawler.search_posts(
-                subreddit_name=subreddit,
-                query=query,
-                sort=sort,
-                time_filter=time_filter,
-                limit=limit,
-                syntax=syntax
-            )
-            search_target = subreddit
-        else:
-            return jsonify({'error': '搜索参数不完整'}), 400
+        try:
+            if search_type == 'global':
+                # 全站搜索
+                logger.info(f"开始全站搜索: query='{query}'")
+                posts = user_crawler.search_posts_global(
+                    query=query,
+                    sort=sort,
+                    time_filter=time_filter,
+                    limit=limit,
+                    syntax=syntax
+                )
+                search_target = 'all (全站搜索)'
+            elif search_type == 'multiple' and subreddit_names:
+                # 多subreddit搜索
+                logger.info(f"开始多subreddit搜索: subreddits={subreddit_names}, query='{query}'")
+                posts = user_crawler.search_posts_multiple_subreddits(
+                    subreddit_names=subreddit_names,
+                    query=query,
+                    sort=sort,
+                    time_filter=time_filter,
+                    limit=limit,
+                    syntax=syntax
+                )
+                search_target = '+'.join(subreddit_names)
+            elif search_type == 'subreddit' and subreddit_names:
+                # 单个subreddit搜索
+                subreddit = subreddit_names[0] if subreddit_names else 'all'
+                logger.info(f"开始单个subreddit搜索: r/{subreddit}, query='{query}'")
+                posts = user_crawler.search_posts(
+                    subreddit_name=subreddit,
+                    query=query,
+                    sort=sort,
+                    time_filter=time_filter,
+                    limit=limit,
+                    syntax=syntax
+                )
+                search_target = subreddit
+            else:
+                return jsonify({'error': '搜索参数不完整'}), 400
+        except Exception as search_error:
+            error_msg = str(search_error)
+            logger.error(f"❌ 搜索执行失败: {error_msg}")
+            logger.error(traceback.format_exc())
+            # 提供更友好的错误信息
+            if 'timeout' in error_msg.lower() or 'timed out' in error_msg.lower():
+                return jsonify({
+                    'error': f'搜索超时，请稍后重试或减少搜索数量。错误详情: {error_msg}'
+                }), 500
+            elif 'too many requests' in error_msg.lower() or 'rate limit' in error_msg.lower():
+                return jsonify({
+                    'error': 'Reddit API请求过于频繁，请稍后重试'
+                }), 429
+            else:
+                return jsonify({
+                    'error': f'搜索失败: {error_msg}'
+                }), 500
         
         # 保存搜索结果到数据库（带user_id）
         new_count = 0

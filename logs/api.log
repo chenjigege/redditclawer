@@ -84532,3 +84532,409 @@ ger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-1
 2025-11-21 13:46:01,713 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
 2025-11-21 13:47:01,748 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
 2025-11-21 13:48:01,676 - backend.config_manager - INFO - 配置文件加载成功: config/reddit_config.json
+2025-11-26 00:49:59,340 - apscheduler.executors.default - WARNING - Run time of job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-11-26 11:00:00 CST)" was missed by 1 day, 13:49:59.332231
+2025-11-26 00:49:59,341 - apscheduler.executors.default - WARNING - Run time of job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-11-26 11:00:00 CST)" was missed by 1 day, 13:49:59.333309
+2025-11-26 11:00:00,013 - apscheduler.executors.default - INFO - Running job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-11-28 11:00:00 CST)" (scheduled at 2025-11-26 11:00:00+08:00)
+2025-11-26 11:00:00,015 - apscheduler.executors.default - INFO - Running job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-11-28 11:00:00 CST)" (scheduled at 2025-11-26 11:00:00+08:00)
+2025-11-26 11:00:00,020 - backend.scheduler - INFO - 开始执行每周任务: r/xToolOfficial
+2025-11-26 11:00:00,021 - backend.scheduler - INFO - 开始执行每周任务: r/xToolOfficial
+2025-11-26 11:00:00,022 - backend.scheduler - INFO - 爬取r/xToolOfficial最近24小时的新帖子
+2025-11-26 11:00:00,022 - backend.scheduler - INFO - 爬取r/xToolOfficial最近24小时的新帖子
+2025-11-26 11:00:00,025 - backend.reddit_crawler - INFO - 按时间范围爬取 r/xToolOfficial: 2025-11-25 03:00:00.021558+00:00 - 2025-11-26 03:00:00.021558+00:00
+2025-11-26 11:00:00,025 - backend.reddit_crawler - INFO - 按时间范围爬取 r/xToolOfficial: 2025-11-25 03:00:00.022947+00:00 - 2025-11-26 03:00:00.022947+00:00
+2025-11-26 11:00:25,291 - backend.reddit_crawler - INFO - 时间范围爬取完成: 13 个帖子
+2025-11-26 11:00:25,352 - backend.database - INFO - 用户 0 批量保存帖子完成: 新增 13, 更新 0
+2025-11-26 11:00:25,352 - backend.scheduler - INFO - 保存帖子: 新增 13, 更新 0
+2025-11-26 11:00:25,352 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6vetx 的所有评论
+2025-11-26 11:00:25,893 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-11-26 11:00:25,904 - backend.database - INFO - 保存评论完成 1p6vetx: 1 条新评论
+2025-11-26 11:00:25,906 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6v7tl 的所有评论
+2025-11-26 11:00:27,292 - backend.reddit_crawler - INFO - 评论爬取完成: 5 条评论
+2025-11-26 11:00:27,298 - backend.database - INFO - 保存评论完成 1p6v7tl: 5 条新评论
+2025-11-26 11:00:27,300 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6v4r4 的所有评论
+2025-11-26 11:00:27,715 - backend.reddit_crawler - INFO - 时间范围爬取完成: 13 个帖子
+2025-11-26 11:00:27,932 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:27,943 - backend.database - INFO - 保存评论完成 1p6v4r4: 0 条新评论
+2025-11-26 11:00:27,946 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6ucvo 的所有评论
+2025-11-26 11:00:27,966 - backend.database - INFO - 用户 0 批量保存帖子完成: 新增 0, 更新 13
+2025-11-26 11:00:27,967 - backend.scheduler - INFO - 保存帖子: 新增 0, 更新 13
+2025-11-26 11:00:27,967 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6vetx 的所有评论
+2025-11-26 11:00:28,831 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-11-26 11:00:28,837 - backend.database - INFO - 保存评论完成 1p6vetx: 0 条新评论
+2025-11-26 11:00:28,839 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6v7tl 的所有评论
+2025-11-26 11:00:29,720 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-11-26 11:00:29,725 - backend.database - INFO - 保存评论完成 1p6ucvo: 2 条新评论
+2025-11-26 11:00:29,728 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6rrzf 的所有评论
+2025-11-26 11:00:30,203 - backend.reddit_crawler - INFO - 评论爬取完成: 5 条评论
+2025-11-26 11:00:30,208 - backend.database - INFO - 保存评论完成 1p6v7tl: 0 条新评论
+2025-11-26 11:00:30,209 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6v4r4 的所有评论
+2025-11-26 11:00:30,735 - backend.reddit_crawler - INFO - 评论爬取完成: 7 条评论
+2025-11-26 11:00:30,738 - backend.database - INFO - 保存评论完成 1p6rrzf: 7 条新评论
+2025-11-26 11:00:30,740 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6pj9q 的所有评论
+2025-11-26 11:00:30,796 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:30,799 - backend.database - INFO - 保存评论完成 1p6v4r4: 0 条新评论
+2025-11-26 11:00:30,799 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6ucvo 的所有评论
+2025-11-26 11:00:31,877 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:31,886 - backend.database - INFO - 保存评论完成 1p6pj9q: 0 条新评论
+2025-11-26 11:00:31,887 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6mpji 的所有评论
+2025-11-26 11:00:32,593 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-11-26 11:00:32,607 - backend.database - INFO - 保存评论完成 1p6ucvo: 0 条新评论
+2025-11-26 11:00:32,609 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6rrzf 的所有评论
+2025-11-26 11:00:33,228 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:33,233 - backend.database - INFO - 保存评论完成 1p6mpji: 0 条新评论
+2025-11-26 11:00:33,234 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6mfjn 的所有评论
+2025-11-26 11:00:33,597 - backend.reddit_crawler - INFO - 评论爬取完成: 7 条评论
+2025-11-26 11:00:33,605 - backend.database - INFO - 保存评论完成 1p6rrzf: 0 条新评论
+2025-11-26 11:00:33,609 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6pj9q 的所有评论
+2025-11-26 11:00:33,790 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:33,795 - backend.database - INFO - 保存评论完成 1p6mfjn: 0 条新评论
+2025-11-26 11:00:33,796 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6ikuc 的所有评论
+2025-11-26 11:00:34,751 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:34,765 - backend.database - INFO - 保存评论完成 1p6pj9q: 0 条新评论
+2025-11-26 11:00:34,766 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6mpji 的所有评论
+2025-11-26 11:00:35,594 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-11-26 11:00:35,601 - backend.database - INFO - 保存评论完成 1p6ikuc: 2 条新评论
+2025-11-26 11:00:35,604 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6hr0z 的所有评论
+2025-11-26 11:00:36,110 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:36,119 - backend.database - INFO - 保存评论完成 1p6mpji: 0 条新评论
+2025-11-26 11:00:36,120 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6mfjn 的所有评论
+2025-11-26 11:00:36,552 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:36,557 - backend.database - INFO - 保存评论完成 1p6hr0z: 0 条新评论
+2025-11-26 11:00:36,558 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6hii0 的所有评论
+2025-11-26 11:00:37,715 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:37,721 - backend.database - INFO - 保存评论完成 1p6mfjn: 0 条新评论
+2025-11-26 11:00:37,721 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6ikuc 的所有评论
+2025-11-26 11:00:37,729 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-11-26 11:00:37,735 - backend.database - INFO - 保存评论完成 1p6hii0: 1 条新评论
+2025-11-26 11:00:37,737 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6fbok 的所有评论
+2025-11-26 11:00:38,541 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-11-26 11:00:38,545 - backend.database - INFO - 保存评论完成 1p6ikuc: 0 条新评论
+2025-11-26 11:00:38,546 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6hr0z 的所有评论
+2025-11-26 11:00:39,084 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:39,086 - backend.database - INFO - 保存评论完成 1p6fbok: 0 条新评论
+2025-11-26 11:00:39,086 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6d5er 的所有评论
+2025-11-26 11:00:39,493 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:39,499 - backend.database - INFO - 保存评论完成 1p6hr0z: 0 条新评论
+2025-11-26 11:00:39,500 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6hii0 的所有评论
+2025-11-26 11:00:40,784 - backend.reddit_crawler - INFO - 评论爬取完成: 20 条评论
+2025-11-26 11:00:40,789 - backend.database - INFO - 保存评论完成 1p6d5er: 20 条新评论
+2025-11-26 11:00:40,799 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-11-26 11:00:40,801 - backend.database - INFO - 保存评论完成 1p6hii0: 0 条新评论
+2025-11-26 11:00:40,802 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6fbok 的所有评论
+2025-11-26 11:00:40,805 - backend.scheduler - INFO - 开始推送 13 个帖子到飞书
+2025-11-26 11:00:40,806 - backend.feishu_push - INFO - 开始批量推送 13 个帖子，推送间隔 5 秒
+2025-11-26 11:00:41,122 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6vetx
+2025-11-26 11:00:41,122 - backend.feishu_push - INFO - 推送成功 (1/13): Can Xtool diode lasers cut clear acrylic?...
+2025-11-26 11:00:42,149 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-11-26 11:00:42,156 - backend.database - INFO - 保存评论完成 1p6fbok: 0 条新评论
+2025-11-26 11:00:42,157 - backend.reddit_crawler - INFO - 开始爬取帖子 1p6d5er 的所有评论
+2025-11-26 11:00:43,480 - backend.reddit_crawler - INFO - 评论爬取完成: 20 条评论
+2025-11-26 11:00:43,483 - backend.database - INFO - 保存评论完成 1p6d5er: 0 条新评论
+2025-11-26 11:00:43,499 - backend.scheduler - INFO - 开始推送 13 个帖子到飞书
+2025-11-26 11:00:43,499 - backend.feishu_push - INFO - 开始批量推送 13 个帖子，推送间隔 5 秒
+2025-11-26 11:00:43,835 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6vetx
+2025-11-26 11:00:43,836 - backend.feishu_push - INFO - 推送成功 (1/13): Can Xtool diode lasers cut clear acrylic?...
+2025-11-26 11:00:46,403 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6v7tl
+2025-11-26 11:00:46,411 - backend.feishu_push - INFO - 推送成功 (2/13): What's the point of buying the F2 if it's not goin...
+2025-11-26 11:00:49,133 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6v7tl
+2025-11-26 11:00:49,135 - backend.feishu_push - INFO - 推送成功 (2/13): What's the point of buying the F2 if it's not goin...
+2025-11-26 11:00:51,687 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6v4r4
+2025-11-26 11:00:51,688 - backend.feishu_push - INFO - 推送成功 (3/13): Glass embossing with F2 Ultra UV...
+2025-11-26 11:00:54,295 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6v4r4
+2025-11-26 11:00:54,296 - backend.feishu_push - INFO - 推送成功 (3/13): Glass embossing with F2 Ultra UV...
+2025-11-26 11:00:56,974 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6ucvo
+2025-11-26 11:00:56,975 - backend.feishu_push - INFO - 推送成功 (4/13): Disappointed in the xTool customer service....
+2025-11-26 11:00:59,556 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6ucvo
+2025-11-26 11:00:59,557 - backend.feishu_push - INFO - 推送成功 (4/13): Disappointed in the xTool customer service....
+2025-11-26 11:01:02,158 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6rrzf
+2025-11-26 11:01:02,165 - backend.feishu_push - INFO - 推送成功 (5/13): Sticky residue from wood?...
+2025-11-26 11:01:04,766 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6rrzf
+2025-11-26 11:01:04,768 - backend.feishu_push - INFO - 推送成功 (5/13): Sticky residue from wood?...
+2025-11-26 11:01:07,353 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6pj9q
+2025-11-26 11:01:07,355 - backend.feishu_push - INFO - 推送成功 (6/13): Material delivery 😁...
+2025-11-26 11:01:10,040 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6pj9q
+2025-11-26 11:01:10,042 - backend.feishu_push - INFO - 推送成功 (6/13): Material delivery 😁...
+2025-11-26 11:01:12,546 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6mpji
+2025-11-26 11:01:12,549 - backend.feishu_push - INFO - 推送成功 (7/13): Question about cache...
+2025-11-26 11:01:15,315 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6mpji
+2025-11-26 11:01:15,317 - backend.feishu_push - INFO - 推送成功 (7/13): Question about cache...
+2025-11-26 11:01:17,843 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6mfjn
+2025-11-26 11:01:17,848 - backend.feishu_push - INFO - 推送成功 (8/13): S1 laser modular cable clip support 3MF STL...
+2025-11-26 11:01:20,583 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6mfjn
+2025-11-26 11:01:20,583 - backend.feishu_push - INFO - 推送成功 (8/13): S1 laser modular cable clip support 3MF STL...
+2025-11-26 11:01:23,033 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6ikuc
+2025-11-26 11:01:23,035 - backend.feishu_push - INFO - 推送成功 (9/13): Last 1 day to lock in your xTool F2 Ultra UV offer...
+2025-11-26 11:01:25,782 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6ikuc
+2025-11-26 11:01:25,785 - backend.feishu_push - INFO - 推送成功 (9/13): Last 1 day to lock in your xTool F2 Ultra UV offer...
+2025-11-26 11:01:28,202 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6hr0z
+2025-11-26 11:01:28,204 - backend.feishu_push - INFO - 推送成功 (10/13): Average waiting times for shipping to EU / Italy?...
+2025-11-26 11:01:30,958 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6hr0z
+2025-11-26 11:01:30,960 - backend.feishu_push - INFO - 推送成功 (10/13): Average waiting times for shipping to EU / Italy?...
+2025-11-26 11:01:33,389 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6hii0
+2025-11-26 11:01:33,390 - backend.feishu_push - INFO - 推送成功 (11/13): UV cutting on wood there is a problem...
+2025-11-26 11:01:36,143 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6hii0
+2025-11-26 11:01:36,144 - backend.feishu_push - INFO - 推送成功 (11/13): UV cutting on wood there is a problem...
+2025-11-26 11:01:38,694 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6fbok
+2025-11-26 11:01:38,696 - backend.feishu_push - INFO - 推送成功 (12/13): Xtool Studio v1.1.10 - Invert image issue...
+2025-11-26 11:01:41,464 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6fbok
+2025-11-26 11:01:41,466 - backend.feishu_push - INFO - 推送成功 (12/13): Xtool Studio v1.1.10 - Invert image issue...
+2025-11-26 11:01:43,876 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6d5er
+2025-11-26 11:01:43,891 - backend.feishu_push - INFO - 推送成功 (13/13): xTool claims to have shipped my order... but UPS c...
+2025-11-26 11:01:43,892 - backend.feishu_push - INFO - 批量推送完成: 13/13 成功
+2025-11-26 11:01:43,956 - backend.scheduler - INFO - 每周任务完成: r/xToolOfficial 找到 13 个帖子, 成功推送 13 个
+2025-11-26 11:01:43,957 - apscheduler.executors.default - INFO - Job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-11-28 11:00:00 CST)" executed successfully
+2025-11-26 11:01:46,744 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1p6d5er
+2025-11-26 11:01:46,745 - backend.feishu_push - INFO - 推送成功 (13/13): xTool claims to have shipped my order... but UPS c...
+2025-11-26 11:01:46,746 - backend.feishu_push - INFO - 批量推送完成: 13/13 成功
+2025-11-26 11:01:46,838 - backend.scheduler - INFO - 每周任务完成: r/xToolOfficial 找到 13 个帖子, 成功推送 13 个
+2025-11-26 11:01:46,839 - apscheduler.executors.default - INFO - Job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-11-28 11:00:00 CST)" executed successfully
+2025-11-28 11:18:56,673 - apscheduler.executors.default - WARNING - Run time of job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-01 11:00:00 CST)" was missed by 0:18:56.670059
+2025-11-28 11:18:56,676 - apscheduler.executors.default - WARNING - Run time of job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-01 11:00:00 CST)" was missed by 0:18:56.669860
+2025-11-28 16:27:39,411 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-28 16:27:39,411 - backend.app - INFO - 认证管理器初始化成功
+2025-11-28 16:27:39,413 - backend.app - INFO - 配置已从统一配置管理器加载
+2025-11-28 16:27:39,413 - backend.app - INFO - 认证管理器初始化成功
+2025-11-28 16:27:40,542 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-28 16:27:40,551 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-28 16:27:40,551 - backend.reddit_crawler - INFO - Reddit API连接成功（用户认证模式）
+2025-11-28 16:27:40,553 - backend.app - INFO - Reddit爬虫初始化成功
+2025-11-28 16:27:40,553 - backend.app - INFO - 飞书推送初始化成功
+2025-11-28 16:27:40,552 - backend.app - INFO - 飞书推送初始化成功
+2025-11-28 16:27:40,557 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-28 16:27:40,560 - backend.scheduler - INFO - 仅设置每周任务: mon,wed,fri 11:00 r/xToolOfficial
+2025-11-28 16:27:40,561 - apscheduler.scheduler - INFO - Added job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据" to job store "default"
+2025-11-28 16:27:40,561 - apscheduler.scheduler - INFO - Scheduler started
+2025-11-28 16:27:40,560 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-28 16:27:40,562 - backend.scheduler - INFO - 仅设置每周任务: mon,wed,fri 11:00 r/xToolOfficial
+2025-11-28 16:27:40,562 - apscheduler.scheduler - INFO - Added job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据" to job store "default"
+2025-11-28 16:27:40,563 - apscheduler.scheduler - INFO - Scheduler started
+2025-11-28 16:27:40,562 - backend.scheduler - INFO - 任务调度器启动成功
+2025-11-28 16:27:40,563 - backend.scheduler - INFO - 当前安排的任务数量: 1
+2025-11-28 16:27:40,563 - backend.scheduler - INFO - 任务: 每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (ID: weekly_xtool_update), 下次运行: 2025-12-01 11:00:00+08:00
+2025-11-28 16:27:40,563 - backend.scheduler - INFO - 任务调度器启动成功
+2025-11-28 16:27:40,563 - backend.scheduler - INFO - 当前安排的任务数量: 1
+2025-11-28 16:27:40,563 - backend.scheduler - INFO - 任务: 每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (ID: weekly_xtool_update), 下次运行: 2025-12-01 11:00:00+08:00
+2025-11-28 16:27:40,563 - backend.app - INFO - 任务调度器初始化成功
+2025-11-28 16:27:40,563 - backend.app - INFO - 任务调度器初始化成功
+2025-12-01 11:00:47,485 - apscheduler.executors.default - INFO - Running job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-01 11:00:00 CST)" (scheduled at 2025-12-01 11:00:00+08:00)
+2025-12-01 11:00:47,492 - backend.scheduler - INFO - 开始执行每周任务: r/xToolOfficial
+2025-12-01 11:00:47,493 - backend.scheduler - INFO - 爬取r/xToolOfficial最近24小时的新帖子
+2025-12-01 11:00:47,486 - apscheduler.executors.default - INFO - Running job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-01 11:00:00 CST)" (scheduled at 2025-12-01 11:00:00+08:00)
+2025-12-01 11:00:47,494 - backend.reddit_crawler - INFO - 按时间范围爬取 r/xToolOfficial: 2025-11-30 03:00:47.493147+00:00 - 2025-12-01 03:00:47.493147+00:00
+2025-12-01 11:00:47,495 - backend.scheduler - INFO - 开始执行每周任务: r/xToolOfficial
+2025-12-01 11:00:47,495 - backend.scheduler - INFO - 爬取r/xToolOfficial最近24小时的新帖子
+2025-12-01 11:00:47,496 - backend.reddit_crawler - INFO - 按时间范围爬取 r/xToolOfficial: 2025-11-30 03:00:47.495473+00:00 - 2025-12-01 03:00:47.495473+00:00
+2025-12-01 11:01:10,869 - backend.reddit_crawler - INFO - 时间范围爬取完成: 9 个帖子
+2025-12-01 11:01:10,921 - backend.database - INFO - 用户 0 批量保存帖子完成: 新增 9, 更新 0
+2025-12-01 11:01:10,921 - backend.scheduler - INFO - 保存帖子: 新增 9, 更新 0
+2025-12-01 11:01:10,921 - backend.reddit_crawler - INFO - 开始爬取帖子 1paunrg 的所有评论
+2025-12-01 11:01:10,988 - backend.reddit_crawler - INFO - 时间范围爬取完成: 9 个帖子
+2025-12-01 11:01:11,007 - backend.database - INFO - 用户 0 批量保存帖子完成: 新增 0, 更新 9
+2025-12-01 11:01:11,007 - backend.scheduler - INFO - 保存帖子: 新增 0, 更新 9
+2025-12-01 11:01:11,007 - backend.reddit_crawler - INFO - 开始爬取帖子 1paunrg 的所有评论
+2025-12-01 11:01:11,308 - backend.reddit_crawler - INFO - 评论爬取完成: 5 条评论
+2025-12-01 11:01:11,312 - backend.database - INFO - 保存评论完成 1paunrg: 5 条新评论
+2025-12-01 11:01:11,319 - backend.reddit_crawler - INFO - 开始爬取帖子 1paufwh 的所有评论
+2025-12-01 11:01:11,384 - backend.reddit_crawler - INFO - 评论爬取完成: 5 条评论
+2025-12-01 11:01:11,386 - backend.database - INFO - 保存评论完成 1paunrg: 0 条新评论
+2025-12-01 11:01:11,386 - backend.reddit_crawler - INFO - 开始爬取帖子 1paufwh 的所有评论
+2025-12-01 11:01:12,310 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-12-01 11:01:12,313 - backend.database - INFO - 保存评论完成 1paufwh: 1 条新评论
+2025-12-01 11:01:12,315 - backend.reddit_crawler - INFO - 开始爬取帖子 1patzit 的所有评论
+2025-12-01 11:01:12,351 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-12-01 11:01:12,361 - backend.database - INFO - 保存评论完成 1paufwh: 0 条新评论
+2025-12-01 11:01:12,362 - backend.reddit_crawler - INFO - 开始爬取帖子 1patzit 的所有评论
+2025-12-01 11:01:13,279 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-12-01 11:01:13,283 - backend.database - INFO - 保存评论完成 1patzit: 1 条新评论
+2025-12-01 11:01:13,285 - backend.reddit_crawler - INFO - 开始爬取帖子 1parp9v 的所有评论
+2025-12-01 11:01:13,364 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-12-01 11:01:13,367 - backend.database - INFO - 保存评论完成 1patzit: 0 条新评论
+2025-12-01 11:01:13,368 - backend.reddit_crawler - INFO - 开始爬取帖子 1parp9v 的所有评论
+2025-12-01 11:01:14,297 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-12-01 11:01:14,302 - backend.database - INFO - 保存评论完成 1parp9v: 4 条新评论
+2025-12-01 11:01:14,305 - backend.reddit_crawler - INFO - 开始爬取帖子 1paq32w 的所有评论
+2025-12-01 11:01:14,397 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-12-01 11:01:14,414 - backend.database - INFO - 保存评论完成 1parp9v: 0 条新评论
+2025-12-01 11:01:14,416 - backend.reddit_crawler - INFO - 开始爬取帖子 1paq32w 的所有评论
+2025-12-01 11:01:15,299 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-01 11:01:15,303 - backend.database - INFO - 保存评论完成 1paq32w: 0 条新评论
+2025-12-01 11:01:15,303 - backend.reddit_crawler - INFO - 开始爬取帖子 1pajo7j 的所有评论
+2025-12-01 11:01:15,372 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-01 11:01:15,377 - backend.database - INFO - 保存评论完成 1paq32w: 0 条新评论
+2025-12-01 11:01:15,377 - backend.reddit_crawler - INFO - 开始爬取帖子 1pajo7j 的所有评论
+2025-12-01 11:01:16,343 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-12-01 11:01:16,348 - backend.database - INFO - 保存评论完成 1pajo7j: 2 条新评论
+2025-12-01 11:01:16,350 - backend.reddit_crawler - INFO - 开始爬取帖子 1paio2y 的所有评论
+2025-12-01 11:01:16,413 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-12-01 11:01:16,416 - backend.database - INFO - 保存评论完成 1pajo7j: 0 条新评论
+2025-12-01 11:01:16,417 - backend.reddit_crawler - INFO - 开始爬取帖子 1paio2y 的所有评论
+2025-12-01 11:01:17,313 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-12-01 11:01:17,317 - backend.database - INFO - 保存评论完成 1paio2y: 2 条新评论
+2025-12-01 11:01:17,319 - backend.reddit_crawler - INFO - 开始爬取帖子 1pahmtv 的所有评论
+2025-12-01 11:01:17,381 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-12-01 11:01:17,385 - backend.database - INFO - 保存评论完成 1paio2y: 0 条新评论
+2025-12-01 11:01:17,386 - backend.reddit_crawler - INFO - 开始爬取帖子 1pahmtv 的所有评论
+2025-12-01 11:01:18,323 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-12-01 11:01:18,328 - backend.database - INFO - 保存评论完成 1pahmtv: 2 条新评论
+2025-12-01 11:01:18,329 - backend.reddit_crawler - INFO - 开始爬取帖子 1paesb8 的所有评论
+2025-12-01 11:01:18,402 - backend.reddit_crawler - INFO - 评论爬取完成: 2 条评论
+2025-12-01 11:01:18,406 - backend.database - INFO - 保存评论完成 1pahmtv: 0 条新评论
+2025-12-01 11:01:18,407 - backend.reddit_crawler - INFO - 开始爬取帖子 1paesb8 的所有评论
+2025-12-01 11:01:19,342 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-12-01 11:01:19,346 - backend.database - INFO - 保存评论完成 1paesb8: 4 条新评论
+2025-12-01 11:01:19,362 - backend.scheduler - INFO - 开始推送 9 个帖子到飞书
+2025-12-01 11:01:19,362 - backend.feishu_push - INFO - 开始批量推送 9 个帖子，推送间隔 5 秒
+2025-12-01 11:01:19,434 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-12-01 11:01:19,436 - backend.database - INFO - 保存评论完成 1paesb8: 0 条新评论
+2025-12-01 11:01:19,447 - backend.scheduler - INFO - 开始推送 9 个帖子到飞书
+2025-12-01 11:01:19,447 - backend.feishu_push - INFO - 开始批量推送 9 个帖子，推送间隔 5 秒
+2025-12-01 11:01:19,698 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paunrg
+2025-12-01 11:01:19,698 - backend.feishu_push - INFO - 推送成功 (1/9): Xtool F2 Ultra UV - time to play...
+2025-12-01 11:01:19,750 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paunrg
+2025-12-01 11:01:19,750 - backend.feishu_push - INFO - 推送成功 (1/9): Xtool F2 Ultra UV - time to play...
+2025-12-01 11:01:24,987 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paufwh
+2025-12-01 11:01:24,989 - backend.feishu_push - INFO - 推送成功 (2/9): F2 ultra frequency...
+2025-12-01 11:01:24,999 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paufwh
+2025-12-01 11:01:24,999 - backend.feishu_push - INFO - 推送成功 (2/9): F2 ultra frequency...
+2025-12-01 11:01:30,425 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1patzit
+2025-12-01 11:01:30,425 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1patzit
+2025-12-01 11:01:30,426 - backend.feishu_push - INFO - 推送成功 (3/9): Same settings but different depths...
+2025-12-01 11:01:30,426 - backend.feishu_push - INFO - 推送成功 (3/9): Same settings but different depths...
+2025-12-01 11:01:35,646 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1parp9v
+2025-12-01 11:01:35,647 - backend.feishu_push - INFO - 推送成功 (4/9): Lightburn...
+2025-12-01 11:01:35,654 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1parp9v
+2025-12-01 11:01:35,655 - backend.feishu_push - INFO - 推送成功 (4/9): Lightburn...
+2025-12-01 11:01:40,803 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paq32w
+2025-12-01 11:01:40,804 - backend.feishu_push - INFO - 推送成功 (5/9): Like a piece of jewelry...
+2025-12-01 11:01:40,879 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paq32w
+2025-12-01 11:01:40,880 - backend.feishu_push - INFO - 推送成功 (5/9): Like a piece of jewelry...
+2025-12-01 11:01:46,049 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pajo7j
+2025-12-01 11:01:46,051 - backend.feishu_push - INFO - 推送成功 (6/9): F1 Ultra and Brass Embossing Depth...
+2025-12-01 11:01:46,088 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pajo7j
+2025-12-01 11:01:46,088 - backend.feishu_push - INFO - 推送成功 (6/9): F1 Ultra and Brass Embossing Depth...
+2025-12-01 11:01:51,343 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paio2y
+2025-12-01 11:01:51,344 - backend.feishu_push - INFO - 推送成功 (7/9): New F2 Ultra...
+2025-12-01 11:01:51,387 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paio2y
+2025-12-01 11:01:51,387 - backend.feishu_push - INFO - 推送成功 (7/9): New F2 Ultra...
+2025-12-01 11:01:56,602 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pahmtv
+2025-12-01 11:01:56,604 - backend.feishu_push - INFO - 推送成功 (8/9): P2S for a condo...
+2025-12-01 11:01:56,627 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pahmtv
+2025-12-01 11:01:56,628 - backend.feishu_push - INFO - 推送成功 (8/9): P2S for a condo...
+2025-12-01 11:02:01,762 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paesb8
+2025-12-01 11:02:01,763 - backend.feishu_push - INFO - 推送成功 (9/9): Personal feedback and summary of public feedback r...
+2025-12-01 11:02:01,764 - backend.feishu_push - INFO - 批量推送完成: 9/9 成功
+2025-12-01 11:02:01,820 - backend.scheduler - INFO - 每周任务完成: r/xToolOfficial 找到 9 个帖子, 成功推送 9 个
+2025-12-01 11:02:01,821 - apscheduler.executors.default - INFO - Job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-03 11:00:00 CST)" executed successfully
+2025-12-01 11:02:01,902 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1paesb8
+2025-12-01 11:02:01,902 - backend.feishu_push - INFO - 推送成功 (9/9): Personal feedback and summary of public feedback r...
+2025-12-01 11:02:01,903 - backend.feishu_push - INFO - 批量推送完成: 9/9 成功
+2025-12-01 11:02:01,951 - backend.scheduler - INFO - 每周任务完成: r/xToolOfficial 找到 9 个帖子, 成功推送 9 个
+2025-12-01 11:02:01,952 - apscheduler.executors.default - INFO - Job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-03 11:00:00 CST)" executed successfully
+2025-12-03 11:32:34,481 - apscheduler.executors.default - WARNING - Run time of job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-05 11:00:00 CST)" was missed by 0:32:34.476398
+2025-12-03 11:32:34,482 - apscheduler.executors.default - WARNING - Run time of job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-05 11:00:00 CST)" was missed by 0:32:34.481034
+2025-12-05 12:42:06,697 - apscheduler.executors.default - WARNING - Run time of job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-08 11:00:00 CST)" was missed by 1:42:06.695916
+2025-12-05 12:42:06,694 - apscheduler.executors.default - WARNING - Run time of job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-08 11:00:00 CST)" was missed by 1:42:06.692502
+2025-12-08 11:04:18,626 - apscheduler.executors.default - INFO - Running job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-10 11:00:00 CST)" (scheduled at 2025-12-08 11:00:00+08:00)
+2025-12-08 11:04:18,641 - backend.scheduler - INFO - 开始执行每周任务: r/xToolOfficial
+2025-12-08 11:04:18,642 - backend.scheduler - INFO - 爬取r/xToolOfficial最近24小时的新帖子
+2025-12-08 11:04:18,644 - backend.reddit_crawler - INFO - 按时间范围爬取 r/xToolOfficial: 2025-12-07 03:04:18.642518+00:00 - 2025-12-08 03:04:18.642518+00:00
+2025-12-08 11:04:18,634 - apscheduler.executors.default - INFO - Running job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-10 11:00:00 CST)" (scheduled at 2025-12-08 11:00:00+08:00)
+2025-12-08 11:04:18,650 - backend.scheduler - INFO - 开始执行每周任务: r/xToolOfficial
+2025-12-08 11:04:18,651 - backend.scheduler - INFO - 爬取r/xToolOfficial最近24小时的新帖子
+2025-12-08 11:04:18,651 - backend.reddit_crawler - INFO - 按时间范围爬取 r/xToolOfficial: 2025-12-07 03:04:18.651136+00:00 - 2025-12-08 03:04:18.651136+00:00
+2025-12-08 11:04:40,367 - backend.reddit_crawler - INFO - 时间范围爬取完成: 8 个帖子
+2025-12-08 11:04:40,431 - backend.database - INFO - 用户 0 批量保存帖子完成: 新增 8, 更新 0
+2025-12-08 11:04:40,431 - backend.scheduler - INFO - 保存帖子: 新增 8, 更新 0
+2025-12-08 11:04:40,431 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgyz84 的所有评论
+2025-12-08 11:04:40,807 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-12-08 11:04:40,813 - backend.database - INFO - 保存评论完成 1pgyz84: 1 条新评论
+2025-12-08 11:04:40,815 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgw4hs 的所有评论
+2025-12-08 11:04:40,947 - backend.reddit_crawler - INFO - 时间范围爬取完成: 8 个帖子
+2025-12-08 11:04:40,984 - backend.database - INFO - 用户 0 批量保存帖子完成: 新增 0, 更新 8
+2025-12-08 11:04:40,985 - backend.scheduler - INFO - 保存帖子: 新增 0, 更新 8
+2025-12-08 11:04:40,985 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgyz84 的所有评论
+2025-12-08 11:04:41,339 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-12-08 11:04:41,344 - backend.database - INFO - 保存评论完成 1pgyz84: 0 条新评论
+2025-12-08 11:04:41,345 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgw4hs 的所有评论
+2025-12-08 11:04:41,778 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:41,782 - backend.database - INFO - 保存评论完成 1pgw4hs: 0 条新评论
+2025-12-08 11:04:41,783 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgo94f 的所有评论
+2025-12-08 11:04:42,367 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:42,371 - backend.database - INFO - 保存评论完成 1pgw4hs: 0 条新评论
+2025-12-08 11:04:42,372 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgo94f 的所有评论
+2025-12-08 11:04:42,785 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:42,789 - backend.database - INFO - 保存评论完成 1pgo94f: 0 条新评论
+2025-12-08 11:04:42,790 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgo0hy 的所有评论
+2025-12-08 11:04:43,350 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:43,355 - backend.database - INFO - 保存评论完成 1pgo94f: 0 条新评论
+2025-12-08 11:04:43,356 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgo0hy 的所有评论
+2025-12-08 11:04:43,799 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:43,803 - backend.database - INFO - 保存评论完成 1pgo0hy: 0 条新评论
+2025-12-08 11:04:43,804 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgnz4q 的所有评论
+2025-12-08 11:04:44,340 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:44,345 - backend.database - INFO - 保存评论完成 1pgo0hy: 0 条新评论
+2025-12-08 11:04:44,346 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgnz4q 的所有评论
+2025-12-08 11:04:44,804 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:44,809 - backend.database - INFO - 保存评论完成 1pgnz4q: 0 条新评论
+2025-12-08 11:04:44,810 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgea2n 的所有评论
+2025-12-08 11:04:45,664 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:45,669 - backend.database - INFO - 保存评论完成 1pgnz4q: 0 条新评论
+2025-12-08 11:04:45,670 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgea2n 的所有评论
+2025-12-08 11:04:45,802 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-12-08 11:04:45,809 - backend.database - INFO - 保存评论完成 1pgea2n: 1 条新评论
+2025-12-08 11:04:45,811 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgdvc5 的所有评论
+2025-12-08 11:04:46,461 - backend.reddit_crawler - INFO - 评论爬取完成: 1 条评论
+2025-12-08 11:04:46,463 - backend.database - INFO - 保存评论完成 1pgea2n: 0 条新评论
+2025-12-08 11:04:46,464 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgdvc5 的所有评论
+2025-12-08 11:04:46,903 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:46,908 - backend.database - INFO - 保存评论完成 1pgdvc5: 0 条新评论
+2025-12-08 11:04:46,909 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgcltp 的所有评论
+2025-12-08 11:04:47,402 - backend.reddit_crawler - INFO - 评论爬取完成: 0 条评论
+2025-12-08 11:04:47,408 - backend.database - INFO - 保存评论完成 1pgdvc5: 0 条新评论
+2025-12-08 11:04:47,409 - backend.reddit_crawler - INFO - 开始爬取帖子 1pgcltp 的所有评论
+2025-12-08 11:04:47,839 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-12-08 11:04:47,848 - backend.database - INFO - 保存评论完成 1pgcltp: 4 条新评论
+2025-12-08 11:04:47,863 - backend.scheduler - INFO - 开始推送 8 个帖子到飞书
+2025-12-08 11:04:47,863 - backend.feishu_push - INFO - 开始批量推送 8 个帖子，推送间隔 5 秒
+2025-12-08 11:04:48,111 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgyz84
+2025-12-08 11:04:48,112 - backend.feishu_push - INFO - 推送成功 (1/8): Inner engraving fluid...
+2025-12-08 11:04:48,371 - backend.reddit_crawler - INFO - 评论爬取完成: 4 条评论
+2025-12-08 11:04:48,377 - backend.database - INFO - 保存评论完成 1pgcltp: 0 条新评论
+2025-12-08 11:04:48,394 - backend.scheduler - INFO - 开始推送 8 个帖子到飞书
+2025-12-08 11:04:48,394 - backend.feishu_push - INFO - 开始批量推送 8 个帖子，推送间隔 5 秒
+2025-12-08 11:04:48,609 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgyz84
+2025-12-08 11:04:48,609 - backend.feishu_push - INFO - 推送成功 (1/8): Inner engraving fluid...
+2025-12-08 11:04:53,277 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgw4hs
+2025-12-08 11:04:53,280 - backend.feishu_push - INFO - 推送成功 (2/8): glass/crystal  cubes/blocks advice and sources...
+2025-12-08 11:04:53,788 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgw4hs
+2025-12-08 11:04:53,789 - backend.feishu_push - INFO - 推送成功 (2/8): glass/crystal  cubes/blocks advice and sources...
+2025-12-08 11:04:58,467 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgo94f
+2025-12-08 11:04:58,469 - backend.feishu_push - INFO - 推送成功 (3/8): Inkjet on M1 Ultra is printing weird...
+2025-12-08 11:04:59,074 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgo94f
+2025-12-08 11:04:59,076 - backend.feishu_push - INFO - 推送成功 (3/8): Inkjet on M1 Ultra is printing weird...
+2025-12-08 11:05:03,669 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgo0hy
+2025-12-08 11:05:03,671 - backend.feishu_push - INFO - 推送成功 (4/8): FINAL CALL: 3 DAYS LEFT to Shine at CES! And get a...
+2025-12-08 11:05:04,245 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgo0hy
+2025-12-08 11:05:04,247 - backend.feishu_push - INFO - 推送成功 (4/8): FINAL CALL: 3 DAYS LEFT to Shine at CES! And get a...
+2025-12-08 11:05:08,903 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgnz4q
+2025-12-08 11:05:08,905 - backend.feishu_push - INFO - 推送成功 (5/8): Engraving Anodized Aluminium Pens with the xTool F...
+2025-12-08 11:05:09,479 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgnz4q
+2025-12-08 11:05:09,481 - backend.feishu_push - INFO - 推送成功 (5/8): Engraving Anodized Aluminium Pens with the xTool F...
+2025-12-08 11:05:14,115 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgea2n
+2025-12-08 11:05:14,117 - backend.feishu_push - INFO - 推送成功 (6/8): Still enjoying the S1!...
+2025-12-08 11:05:14,631 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgea2n
+2025-12-08 11:05:14,633 - backend.feishu_push - INFO - 推送成功 (6/8): Still enjoying the S1!...
+2025-12-08 11:05:19,322 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgdvc5
+2025-12-08 11:05:19,325 - backend.feishu_push - INFO - 推送成功 (7/8): How do i focus my laser...
+2025-12-08 11:05:19,782 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgdvc5
+2025-12-08 11:05:19,783 - backend.feishu_push - INFO - 推送成功 (7/8): How do i focus my laser...
+2025-12-08 11:05:24,491 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgcltp
+2025-12-08 11:05:24,493 - backend.feishu_push - INFO - 推送成功 (8/8): Where best place to order bulk k9 crystal?...
+2025-12-08 11:05:24,494 - backend.feishu_push - INFO - 批量推送完成: 8/8 成功
+2025-12-08 11:05:24,545 - backend.scheduler - INFO - 每周任务完成: r/xToolOfficial 找到 8 个帖子, 成功推送 8 个
+2025-12-08 11:05:24,546 - apscheduler.executors.default - INFO - Job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-10 11:00:00 CST)" executed successfully
+2025-12-08 11:05:25,000 - backend.feishu_push - INFO - 成功推送帖子(JSON): 1pgcltp
+2025-12-08 11:05:25,000 - backend.feishu_push - INFO - 推送成功 (8/8): Where best place to order bulk k9 crystal?...
+2025-12-08 11:05:25,000 - backend.feishu_push - INFO - 批量推送完成: 8/8 成功
+2025-12-08 11:05:25,032 - backend.scheduler - INFO - 每周任务完成: r/xToolOfficial 找到 8 个帖子, 成功推送 8 个
+2025-12-08 11:05:25,033 - apscheduler.executors.default - INFO - Job "每周任务: mon,wed,fri 11:00 更新r/xToolOfficial数据 (trigger: cron[day_of_week='mon,wed,fri', hour='11', minute='0'], next run at: 2025-12-10 11:00:00 CST)" executed successfully
